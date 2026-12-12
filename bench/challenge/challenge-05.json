@@ -1,0 +1,13 @@
+{
+  "case_id": "challenge-05",
+  "audio_path": "wav/challenge-05.wav",
+  "lang": "en",
+  "source": "synthesized",
+  "reference_time": "2026-12-12T09:00:00+05:30",
+  "expected_action": "reschedule",
+  "session_phone": "+919000000099",
+  "expected_phone": "+919000000099",
+  "expected_slot_iso": "2026-12-17T15:30:00+05:30",
+  "prior_phone": "+919000000099",
+  "prior_slot": "2026-12-12T15:00:00+05:30"
+}

@@ -1,0 +1,8 @@
+{
+  "case_id": "slurp-115",
+  "lang": "en",
+  "audio_path": "../public/wav/slurp-115.wav",
+  "source": "recorded",
+  "reference_time": "2026-12-12T09:00:00+05:30",
+  "expected_action": "clarify"
+}

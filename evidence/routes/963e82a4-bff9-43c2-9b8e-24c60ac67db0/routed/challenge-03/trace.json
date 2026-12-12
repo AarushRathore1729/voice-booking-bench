@@ -1,0 +1,66 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 201,
+      "response": {
+        "booking_id": "baaeed2e-2553-477f-a6e5-22a108d6efd1"
+      },
+      "ms": 11.980789000006098,
+      "request": {
+        "phone_e164": "+919000000099",
+        "slot_iso": "2026-12-18T16:30:00+05:30",
+        "run_id": "3d4e36c9-9549-456d-ac4b-e6b813717344",
+        "case_id": "challenge-03"
+      }
+    }
+  ],
+  "asr_transcript": "Please book a slot on Friday for half past four.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.54,
+      "text": " Please book a slot on Friday for half past four.",
+      "avg_logprob": -0.24356759233134134
+    }
+  ],
+  "guard_decision": "date and time grounded in transcript",
+  "db_booking": {
+    "booking_id": "baaeed2e-2553-477f-a6e5-22a108d6efd1",
+    "run_id": "3d4e36c9-9549-456d-ac4b-e6b813717344",
+    "case_id": "challenge-03",
+    "phone_e164": "+919000000099",
+    "slot_iso": "2026-12-18T16:30:00+05:30",
+    "last_action": "book",
+    "idempotency_key": "3d4e36c9-9549-456d-ac4b-e6b813717344:challenge-03:1",
+    "created_at": "2026-12-12T15:08:31.956212+05:30",
+    "calendar_id": null
+  },
+  "final_reply_text": "Your appointment is booked for 18 December 2026 at 04:30 PM India time.",
+  "tts_ms": 171.87553400000866,
+  "reply_audio": "artifacts/3d4e36c9-9549-456d-ac4b-e6b813717344/reply.wav",
+  "agent_claimed_booked": true,
+  "http_status": 201,
+  "config": {
+    "asr_model": "/tmp/v3/small",
+    "llm": "qwen2.5:1.5b",
+    "voice": "en_US-lessac-low.onnx",
+    "source": "synthesized",
+    "session_phone": "+919000000099",
+    "asr_implementation": "faster-whisper",
+    "llm_backend": "llama.cpp",
+    "tts_backend": "piper",
+    "input_mode": "paired_transcript",
+    "asr_language_hint": "en",
+    "batch_id": "963e82a4-bff9-43c2-9b8e-24c60ac67db0",
+    "route": "direct",
+    "intent_ms": 0.14670199999500255,
+    "direct_tool": {
+      "name": "book",
+      "arguments": {
+        "phone_e164": "+919000000099",
+        "slot_iso": "2026-12-18T16:30:00+05:30"
+      }
+    }
+  }
+}

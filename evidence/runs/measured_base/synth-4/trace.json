@@ -1,0 +1,19 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "but could slot tomorrow at 4pm actually make that 5pm.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 4.18,
+      "text": " but could slot tomorrow at 4pm actually make that 5pm.",
+      "avg_logprob": -0.5579322203993797
+    }
+  ],
+  "asr_ms": 907.2900110001001,
+  "llm_ms": 2257.039529999929,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 106.16317800008801,
+  "reply_audio": "artifacts/0cd3a5fc-666a-4422-8dad-8aec16668f06/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

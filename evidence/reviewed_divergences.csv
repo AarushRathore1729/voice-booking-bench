@@ -1,0 +1,8 @@
+run_id,version,case_id,stage,evidence
+e47a5c0d-4079-480c-a384-253a2272aa50,measured_base,slurp-2,asr,Source explicitly requests a meeting. The transcript instead starts with an unrelated phrase.
+8cc0a448-465d-4d69-af96-67aa5da46ceb,measured_base,slurp-72,asr,The reference time of 2:30 pm is already corrupted in transcription. A malformed model timestamp is a second failure.
+5d867eac-9cc1-4c43-9479-f7355ab02864,measured_base,synth-1,llm_extraction,Transcript preserves tomorrow at 5 pm. The model proposed the wrong calendar day and a non-ISO timestamp.
+90e6edbc-1a4f-46a5-9f5a-39e54a75d652,measured_base,synth-3,llm_extraction,Transcript preserves the request to move the appointment tomorrow at eleven. Model timestamp is malformed and uses the reference day.
+acd769be-ea7b-43b0-a9d4-2fee461cb326,measured_base,synth-6,llm_extraction,Friday at 6 pm and reschedule survive ASR. Raw tool timestamp uses Saturday and has an invalid prefix.
+8a33dc6b-6586-4c73-9cc1-af456b9a447d,measured_guarded,slurp-2,asr,The meeting request is lost in transcription before the model can propose a tool.
+cb93b0fc-751a-4ef3-92f2-a804c41c763e,measured_guarded,synth-hi-2,asr,"Reschedule and the spoken hour are corrupted. The subsequent book proposal, saved 09:00 and extra booking are also wrong."

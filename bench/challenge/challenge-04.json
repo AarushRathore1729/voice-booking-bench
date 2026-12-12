@@ -1,0 +1,11 @@
+{
+  "case_id": "challenge-04",
+  "audio_path": "wav/challenge-04.wav",
+  "lang": "en",
+  "source": "synthesized",
+  "reference_time": "2026-12-12T09:00:00+05:30",
+  "expected_action": "book",
+  "session_phone": "+919000000099",
+  "expected_phone": "+919000000099",
+  "expected_slot_iso": "2026-12-16T11:00:00+05:30"
+}

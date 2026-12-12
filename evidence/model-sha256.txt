@@ -1,0 +1,4 @@
+dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1  whisper/model.bin
+3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671  whisper-small/model.bin
+f7d01dde371555732c4c314111ac79672b1a5ce2fc19266ab42178fd8df7f375  piper/en_US-lessac-low.onnx
+169964b0871667f6793416d4b35e97357a68ba1ad01df8580c28048989ee7693  piper/hi_IN-pratham-medium.onnx

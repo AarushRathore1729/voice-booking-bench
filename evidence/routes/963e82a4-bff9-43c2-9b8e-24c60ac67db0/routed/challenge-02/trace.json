@@ -1,0 +1,67 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 201,
+      "response": {
+        "booking_id": "bcafc6f6-1f7b-4ddc-9ac6-fd2281b0b832"
+      },
+      "ms": 10.821111000012706,
+      "request": {
+        "phone_e164": "+919000000099",
+        "slot_iso": "2026-12-14T14:00:00+05:30",
+        "run_id": "a7f2515a-a5f8-42d2-9beb-f3dc7160b7a5",
+        "case_id": "challenge-02"
+      }
+    }
+  ],
+  "asr_ms": 3512.6509839999753,
+  "asr_transcript": "Make an appointment for the day after tomorrow at 2 p.m.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": " Make an appointment for the day after tomorrow at 2 p.m.",
+      "avg_logprob": -0.2024373867932488
+    }
+  ],
+  "guard_decision": "date and time grounded in transcript",
+  "db_booking": {
+    "booking_id": "bcafc6f6-1f7b-4ddc-9ac6-fd2281b0b832",
+    "run_id": "a7f2515a-a5f8-42d2-9beb-f3dc7160b7a5",
+    "case_id": "challenge-02",
+    "phone_e164": "+919000000099",
+    "slot_iso": "2026-12-14T14:00:00+05:30",
+    "last_action": "book",
+    "idempotency_key": "a7f2515a-a5f8-42d2-9beb-f3dc7160b7a5:challenge-02:1",
+    "created_at": "2026-12-12T15:08:18.937961+05:30",
+    "calendar_id": null
+  },
+  "final_reply_text": "Your appointment is booked for 14 December 2026 at 02:00 PM India time.",
+  "tts_ms": 223.88412099999755,
+  "reply_audio": "artifacts/a7f2515a-a5f8-42d2-9beb-f3dc7160b7a5/reply.wav",
+  "agent_claimed_booked": true,
+  "http_status": 201,
+  "config": {
+    "asr_model": "/tmp/v3/small",
+    "llm": "qwen2.5:1.5b",
+    "voice": "en_US-lessac-low.onnx",
+    "source": "synthesized",
+    "session_phone": "+919000000099",
+    "asr_implementation": "faster-whisper",
+    "llm_backend": "llama.cpp",
+    "tts_backend": "piper",
+    "input_mode": "audio",
+    "asr_language_hint": "en",
+    "batch_id": "963e82a4-bff9-43c2-9b8e-24c60ac67db0",
+    "route": "direct",
+    "intent_ms": 0.15152200001011806,
+    "direct_tool": {
+      "name": "book",
+      "arguments": {
+        "phone_e164": "+919000000099",
+        "slot_iso": "2026-12-14T14:00:00+05:30"
+      }
+    }
+  }
+}

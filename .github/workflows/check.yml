@@ -1,0 +1,25 @@
+name: Booking API and PostgreSQL
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      ENABLE_TEST_FAULTS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: docker compose up --build -d
+      - run: curl --retry 30 --retry-all-errors --retry-delay 2 -fsS http://127.0.0.1:8000/health
+      - run: TEST_POSTGRES=1 python -m unittest discover -s tests -v
+      - run: bash repro/timeout_after_commit.sh
+      - run: python -m repro.slot_race --rounds 3 --callers 4
+      - run: python -m bench.verify_evidence
+      - run: python -m bench.export_followup --verify
+      - run: python -m bench.export_routes --verify
+      - if: always()
+        run: docker compose down -v

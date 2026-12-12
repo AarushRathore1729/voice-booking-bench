@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voice Booking Bench · Replay</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:36px 18px 80px;max-width:960px;background:#f5f5f0;color:#15362f;font:16px/1.52 system-ui,sans-serif}
+h1,h2,h3,p{margin:0 0 14px}h1{font-size:clamp(32px,5vw,52px);letter-spacing:-.045em}h2{font-size:23px;line-height:1.3}h3{font-size:17px}
+section,article,header{padding:24px;border-radius:15px;background:white;margin-bottom:18px;border:1px solid #dae0d9}
+header{background:#123d37;color:white}header p{margin:0;color:#d1e8dd}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:8px 4px;text-align:right;border-bottom:1px solid #dde3de}th:first-child{text-align:left}td:last-child{font-weight:650}
+small{display:block;text-transform:uppercase;font:600 12px/1.5 system-ui;letter-spacing:.055em;color:#53665c;margin-bottom:8px}
+.note{margin:16px 0 0;color:#476157;font-size:14px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.decision{min-width:0;background:#f4f7f4;padding:18px;border-radius:12px}
+summary{cursor:pointer;color:#23564c;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}audio{width:100%;max-width:420px;margin-bottom:12px}
+.miss,.pass{float:right;color:#086e53;font-weight:650;font-size:14px}.miss{color:#a13a22}nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:22px 0 12px;flex-wrap:wrap}
+select,button{font:inherit;padding:9px 12px;border-radius:8px;border:1px solid #9bac9f;background:white;color:inherit;cursor:pointer}button:disabled{opacity:.4}
+@media(max-width:660px){.grid{grid-template-columns:1fr}article,header,section{padding:15px}table{font-size:13px}nav label{width:100%}}
+</style>
+<header><h1>Voice Booking Bench</h1><p>12 synthesized English requests · paired decisions · PostgreSQL read-back</p></header>
+<section><h2>When does a booking need a model?</h2><table><thead><tr><th>Measure</th><th>Always call Qwen</th><th>Route by intent</th></tr></thead><tbody>{{TABLE}}</tbody></table>
+<p class="note">Each pair shares one Whisper transcript. The routed policy also normalizes spoken times. Intent time includes routing and any model request. It excludes speech recognition, final validation, HTTP and speech synthesis.</p></section>
+<nav><label for="pick"><b>Listen to a request</b></label><select id="pick">{{OPTIONS}}</select><div><button id="prev" disabled>Previous</button> <button id="next">Next</button></div></nav>
+{{CASES}}
+<section><h2>What happens when callers compete?</h2><p>Across {{ROUNDS}} rounds per policy, independent requests overbooked {{LEGACY}} slots in the original ledger and {{EXCLUSIVE}} with calendar uniqueness enabled.</p><p class="note">Separate HTTP concurrency test. Each participant uses a distinct operation key. The database rejects a second claim for the same calendar and instant.</p></section>
+<script>
+const pick=document.querySelector('#pick'), prev=document.querySelector('#prev'), next=document.querySelector('#next');
+function display(){
+ document.querySelectorAll('audio').forEach(audio=>audio.pause());
+ document.querySelectorAll('article').forEach(item=>item.hidden=item.id!==pick.value);
+ prev.disabled=pick.selectedIndex===0;
+ next.disabled=pick.selectedIndex===pick.options.length-1;
+}
+pick.onchange=display;
+prev.onclick=()=>{pick.selectedIndex--;display()};
+next.onclick=()=>{pick.selectedIndex++;display()};
+display();
+</script></html>

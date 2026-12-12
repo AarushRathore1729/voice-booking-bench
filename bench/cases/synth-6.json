@@ -1,0 +1,13 @@
+{
+  "case_id": "synth-6",
+  "lang": "en",
+  "audio_path": "../synthetic/wav/synth-6.wav",
+  "source": "synthesized",
+  "reference_time": "2026-12-12T09:00:00+05:30",
+  "expected_action": "reschedule",
+  "session_phone": "+919000000009",
+  "expected_phone": "+919000000009",
+  "expected_slot_iso": "2026-12-18T18:00:00+05:30",
+  "prior_phone": "+919000000009",
+  "prior_slot": "2026-12-12T15:00:00+05:30"
+}

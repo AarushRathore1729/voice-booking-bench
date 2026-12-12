@@ -1,0 +1,19 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "Let me tell you a couple of words for tomorrow 10 a.m.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.92,
+      "text": " Let me tell you a couple of words for tomorrow 10 a.m.",
+      "avg_logprob": -0.8725658688280318
+    }
+  ],
+  "asr_ms": 976.612474000035,
+  "llm_ms": 1667.4202850000484,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 109.39003499993305,
+  "reply_audio": "artifacts/8a33dc6b-6586-4c73-9cc1-af456b9a447d/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

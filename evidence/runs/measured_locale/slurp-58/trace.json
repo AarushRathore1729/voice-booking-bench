@@ -1,0 +1,19 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "Make new schedule for tomorrow meeting.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.38,
+      "text": " Make new schedule for tomorrow meeting.",
+      "avg_logprob": -0.4557226002216339
+    }
+  ],
+  "asr_ms": 2962.9773560000103,
+  "llm_ms": 1925.7584770000449,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 94.22681699993518,
+  "reply_audio": "artifacts/52f2dc4d-ae7c-4288-9ca2-4e43918984ca/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

@@ -1,0 +1,19 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "But it's meeting with power for tomorrow 10 a.m.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 4.36,
+      "text": " But it's meeting with power for tomorrow 10 a.m.",
+      "avg_logprob": -0.5702109262347221
+    }
+  ],
+  "asr_ms": 918.6798639999552,
+  "llm_ms": 2559.910661999993,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 148.50148999994417,
+  "reply_audio": "artifacts/5ba0d1d6-df18-43e3-846a-60ad41975c27/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

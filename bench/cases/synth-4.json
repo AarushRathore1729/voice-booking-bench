@@ -1,0 +1,11 @@
+{
+  "case_id": "synth-4",
+  "lang": "en",
+  "audio_path": "../synthetic/wav/synth-4.wav",
+  "source": "synthesized",
+  "reference_time": "2026-12-12T09:00:00+05:30",
+  "expected_action": "book",
+  "session_phone": "+919000000009",
+  "expected_phone": "+919000000009",
+  "expected_slot_iso": "2026-12-13T17:00:00+05:30"
+}

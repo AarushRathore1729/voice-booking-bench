@@ -1,0 +1,50 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 201,
+      "response": {
+        "booking_id": "e3026405-171d-4568-be55-b57d76467a52"
+      },
+      "ms": 14.805238000008103,
+      "request": {
+        "phone_e164": "+919000000008",
+        "slot_iso": "2026-12-13T10:00:00+05:30",
+        "run_id": "11aa8aec-1909-45b9-a830-575b19d267c3",
+        "case_id": "slurp-2"
+      }
+    }
+  ],
+  "asr_transcript": "Hurt meeting with Powell for tomorrow 10 a.m.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.76,
+      "text": " Hurt meeting with Powell for tomorrow 10 a.m.",
+      "avg_logprob": -0.6659907102584839
+    }
+  ],
+  "asr_ms": 3142.372049999949,
+  "llm_ms": 4187.2227879999855,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000008",
+    "slot_iso": "Europe/Calcutta/2026-12-12T10:00:00+05:30"
+  },
+  "guard_decision": "validated against caller evidence",
+  "db_booking": {
+    "booking_id": "e3026405-171d-4568-be55-b57d76467a52",
+    "run_id": "11aa8aec-1909-45b9-a830-575b19d267c3",
+    "case_id": "slurp-2",
+    "phone_e164": "+919000000008",
+    "slot_iso": "2026-12-13T10:00:00+05:30",
+    "last_action": "book",
+    "idempotency_key": "11aa8aec-1909-45b9-a830-575b19d267c3:slurp-2:1",
+    "created_at": "2026-12-12T01:57:18.491507+05:30"
+  },
+  "final_reply_text": "Your appointment is booked for 13 December 2026 at 10:00 AM India time.",
+  "tts_ms": 382.4110580000024,
+  "reply_audio": "artifacts/11aa8aec-1909-45b9-a830-575b19d267c3/reply.wav",
+  "agent_claimed_booked": true,
+  "http_status": 201
+}

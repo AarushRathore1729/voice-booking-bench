@@ -1,0 +1,24 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "मेरा अपाईट्मेंट मनदे सुबहा दस भजे रिशे जूल कर दो",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": " मेरा अपाईट्मेंट मनदे सुबहा दस भजे रिशे जूल कर दो",
+      "avg_logprob": -0.4399860953462535
+    }
+  ],
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000009",
+    "slot_iso": "2026-12-12T09:00:00+05:30"
+  },
+  "guard_decision": "selected appointment; clarification needed before creating an additional booking",
+  "db_booking": null,
+  "final_reply_text": "You already have an appointment selected. Do you want to move it or book an additional appointment?",
+  "tts_ms": 248.73158399998374,
+  "reply_audio": "artifacts/53be5b4e-7636-4cf1-82fc-b805a3d3d7ec/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

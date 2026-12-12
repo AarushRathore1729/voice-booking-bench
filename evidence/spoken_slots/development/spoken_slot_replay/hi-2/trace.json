@@ -1,0 +1,36 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "यदी नहीं, तो समवनद तूर्यल्स के लिए ख्रपे हमारी बेबसाइत पर जाएं. इस तूर्यल के लिए में अपियोग कर रही हूं, अपियोग कर रही हूं,",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 4.52,
+      "text": " यदी नहीं, तो समवनद तूर्यल्स के लिए ख्रपे हमारी बेबसाइत पर जाएं.",
+      "avg_logprob": -0.4169300291273329
+    },
+    {
+      "start": 4.6,
+      "end": 7.0,
+      "text": " इस तूर्यल के लिए में अपियोग कर रही हूं,",
+      "avg_logprob": -0.4169300291273329
+    },
+    {
+      "start": 7.0,
+      "end": 10.86,
+      "text": " अपियोग कर रही हूं,",
+      "avg_logprob": -0.49770759499591327
+    }
+  ],
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919876543210",
+    "slot_iso": "2026-12-12T09:00:00+05:30"
+  },
+  "guard_decision": "caller negated or qualified the request",
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 162.45280800001183,
+  "reply_audio": "artifacts/9ba73a09-a9ca-4902-90c5-1487d257e396/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

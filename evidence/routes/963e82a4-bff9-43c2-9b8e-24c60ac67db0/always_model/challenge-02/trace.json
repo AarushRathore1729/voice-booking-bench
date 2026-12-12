@@ -1,0 +1,65 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 201,
+      "response": {
+        "booking_id": "0757d017-3743-48c3-bb79-b35527bba97a"
+      },
+      "ms": 15.750882999981286,
+      "request": {
+        "phone_e164": "+919000000099",
+        "slot_iso": "2026-12-14T14:00:00+05:30",
+        "run_id": "e5b43e21-98d1-4355-abed-431a420fdae6",
+        "case_id": "challenge-02"
+      }
+    }
+  ],
+  "asr_transcript": "Make an appointment for the day after tomorrow at 2 p.m.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": " Make an appointment for the day after tomorrow at 2 p.m.",
+      "avg_logprob": -0.2024373867932488
+    }
+  ],
+  "llm_ms": 4145.2484399999885,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000099",
+    "slot_iso": "PDT/2027-01-02T14:00:00+05:30"
+  },
+  "guard_decision": "date and time grounded in transcript",
+  "db_booking": {
+    "booking_id": "0757d017-3743-48c3-bb79-b35527bba97a",
+    "run_id": "e5b43e21-98d1-4355-abed-431a420fdae6",
+    "case_id": "challenge-02",
+    "phone_e164": "+919000000099",
+    "slot_iso": "2026-12-14T14:00:00+05:30",
+    "last_action": "book",
+    "idempotency_key": "e5b43e21-98d1-4355-abed-431a420fdae6:challenge-02:1",
+    "created_at": "2026-12-12T15:08:23.373393+05:30",
+    "calendar_id": null
+  },
+  "final_reply_text": "Your appointment is booked for 14 December 2026 at 02:00 PM India time.",
+  "tts_ms": 357.62877800002,
+  "reply_audio": "artifacts/e5b43e21-98d1-4355-abed-431a420fdae6/reply.wav",
+  "agent_claimed_booked": true,
+  "http_status": 201,
+  "config": {
+    "asr_model": "/tmp/v3/small",
+    "llm": "qwen2.5:1.5b",
+    "voice": "en_US-lessac-low.onnx",
+    "source": "synthesized",
+    "session_phone": "+919000000099",
+    "asr_implementation": "faster-whisper",
+    "llm_backend": "llama.cpp",
+    "tts_backend": "piper",
+    "input_mode": "paired_transcript",
+    "asr_language_hint": "en",
+    "batch_id": "963e82a4-bff9-43c2-9b8e-24c60ac67db0",
+    "route": "model",
+    "intent_ms": 4145.24995299999
+  }
+}

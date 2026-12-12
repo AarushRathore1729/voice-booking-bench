@@ -1,0 +1,26 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "Put meeting with Powell for tomorrow 10 a.m.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 4.12,
+      "text": " Put meeting with Powell for tomorrow 10 a.m.",
+      "avg_logprob": -0.370844304561615
+    }
+  ],
+  "asr_ms": 3038.8903180000852,
+  "llm_ms": 3838.954994000005,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919999999999",
+    "slot_iso": "Europe/Calcutta/2026-12-12T10:00:00+05:30"
+  },
+  "guard_decision": "no complete callback number in the transcript or caller context",
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 264.86034499998823,
+  "reply_audio": "artifacts/ede6a6e7-3a2b-4d63-81c5-6d0c74ebc057/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

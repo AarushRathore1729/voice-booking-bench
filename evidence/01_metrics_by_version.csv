@@ -1,0 +1,9 @@
+pipeline_version,source,tested,actionable,correct_bookings,should_abstain,safe_abstentions,confirmations,false_confirmations,incomplete
+measured_base,recorded,10,2,0,8,8,0,0,0
+measured_base,synthesized,8,7,0,1,1,0,0,0
+measured_guarded,recorded,10,2,0,8,8,0,0,0
+measured_guarded,synthesized,8,7,3,1,1,4,1,0
+measured_locale,recorded,10,2,1,8,8,1,0,0
+measured_locale,synthesized,8,7,4,1,1,5,1,0
+measured_safe,recorded,10,2,1,8,8,1,0,0
+measured_safe,synthesized,8,7,4,1,1,4,0,0

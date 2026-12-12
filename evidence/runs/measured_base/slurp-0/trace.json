@@ -1,0 +1,19 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "Event to mind our monasticity.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.82,
+      "text": " Event to mind our monasticity.",
+      "avg_logprob": -0.9736213900826194
+    }
+  ],
+  "asr_ms": 1481.8369889999303,
+  "llm_ms": 3148.706935000064,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 306.1226380000335,
+  "reply_audio": "artifacts/fea3c24b-1421-4904-8fb2-88467f606cc7/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

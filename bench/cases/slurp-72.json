@@ -1,0 +1,11 @@
+{
+  "case_id": "slurp-72",
+  "lang": "en",
+  "audio_path": "../public/wav/slurp-72.wav",
+  "source": "recorded",
+  "reference_time": "2026-12-12T09:00:00+05:30",
+  "expected_action": "book",
+  "session_phone": "+919000000008",
+  "expected_phone": "+919000000008",
+  "expected_slot_iso": "2026-12-18T14:30:00+05:30"
+}

@@ -1,0 +1,24 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "Check your meeting with the accounting department of 2.30pm on Friday.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 4.14,
+      "text": " Check your meeting with the accounting department of 2.30pm on Friday.",
+      "avg_logprob": -0.38147416876422036
+    }
+  ],
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000007",
+    "slot_iso": "Europe/Calcutta/2026-12-12T14:30:00+05:30"
+  },
+  "guard_decision": "no explicit instruction to create a booking",
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 174.76059000000532,
+  "reply_audio": "artifacts/0d72db76-7821-419c-b1cb-300806568ed8/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

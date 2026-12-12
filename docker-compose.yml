@@ -1,0 +1,27 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: bench
+      POSTGRES_USER: bench
+      POSTGRES_PASSWORD: localbench
+    ports: ["127.0.0.1:5433:5432"]
+    volumes:
+      - bench-data:/var/lib/postgresql/data
+      - ./data/schema.sql:/docker-entrypoint-initdb.d/001-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bench -d bench && psql -U bench -d bench -tAc \"SELECT to_regclass('public.webhook_logs') IS NOT NULL\" | grep -qx t"]
+      interval: 3s
+      timeout: 4s
+      retries: 30
+  api:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://bench:localbench@db:5432/bench
+      ENABLE_TEST_FAULTS: ${ENABLE_TEST_FAULTS:-0}
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  bench-data:

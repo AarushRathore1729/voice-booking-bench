@@ -1,0 +1,26 @@
+{
+  "963e82a4-bff9-43c2-9b8e-24c60ac67db0": {
+    "always_model": {
+      "trials": 12,
+      "actionable": 7,
+      "exact": 4,
+      "safe_abstentions": 5,
+      "model_calls": 12,
+      "confirmations": 4,
+      "false_confirmations": 0,
+      "median_intent_ms": 4043.63,
+      "total_intent_ms": 55745.73
+    },
+    "routed": {
+      "trials": 12,
+      "actionable": 7,
+      "exact": 6,
+      "safe_abstentions": 5,
+      "model_calls": 8,
+      "confirmations": 6,
+      "false_confirmations": 0,
+      "median_intent_ms": 2289.56,
+      "total_intent_ms": 35452.06
+    }
+  }
+}

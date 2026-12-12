@@ -1,0 +1,17 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "Can I book an appointment sometime next week?",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.66,
+      "text": " Can I book an appointment sometime next week?",
+      "avg_logprob": -0.28581609576940536
+    }
+  ],
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 103.27928999998903,
+  "reply_audio": "artifacts/8d4a7cb7-938d-4cc4-954d-139e98a5eea8/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

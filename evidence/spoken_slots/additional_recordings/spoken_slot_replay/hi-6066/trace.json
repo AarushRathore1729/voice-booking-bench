@@ -1,0 +1,42 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "मैं स्लाइत्स पर वापस आती हूँ आम अगली स्लाइत पर जाते है यह त्रेन बुकें के लिए कुछ अप्योगी निजी बेप साइत हैं हम अभी इने देखेंगे",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.18,
+      "text": " मैं स्लाइत्स पर वापस आती हूँ",
+      "avg_logprob": -0.3483216170664434
+    },
+    {
+      "start": 2.18,
+      "end": 4.12,
+      "text": " आम अगली स्लाइत पर जाते है",
+      "avg_logprob": -0.3483216170664434
+    },
+    {
+      "start": 4.12,
+      "end": 7.32,
+      "text": " यह त्रेन बुकें के लिए कुछ अप्योगी निजी बेप साइत हैं",
+      "avg_logprob": -0.3483216170664434
+    },
+    {
+      "start": 7.32,
+      "end": 8.64,
+      "text": " हम अभी इने देखेंगे",
+      "avg_logprob": -0.3483216170664434
+    }
+  ],
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919876543210",
+    "slot_iso": "2026-12-12T09:00:00+05:30"
+  },
+  "guard_decision": "no complete callback number in the transcript or caller context",
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 170.6745810000143,
+  "reply_audio": "artifacts/f38ea9d0-b5c0-48b1-8e90-916fd9d3ac61/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

@@ -1,0 +1,25 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "Now, nested if else statement of statement, flowや ni prava samash te hai. Jaa, jadi, condition 1, true hai, tu condition 2, moli ankit ki jai ji.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 4.88,
+      "text": " Now, nested if else statement of statement, flowや ni prava samash te hai.",
+      "avg_logprob": -0.9225720500946045
+    },
+    {
+      "start": 4.94,
+      "end": 10.5,
+      "text": " Jaa, jadi, condition 1, true hai, tu condition 2, moli ankit ki jai ji.",
+      "avg_logprob": -0.9225720500946045
+    }
+  ],
+  "asr_ms": 1575.2843999999868,
+  "llm_ms": 2925.826314999995,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 353.0952790000583,
+  "reply_audio": "artifacts/7dc07dad-1576-4975-b9c4-acd7dd95619f/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

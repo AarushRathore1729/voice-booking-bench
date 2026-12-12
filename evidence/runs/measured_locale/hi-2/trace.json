@@ -1,0 +1,31 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "यदि नहीं तो सम्वनदे टूर्यल्स के लिए क्रपे हमारी बैबसाइत पर जाएं इस टूर्यल के लिए में अप्योग कर रही हूं उबंटूलिनक्स 12.04, Operating system of",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 4.52,
+      "text": " यदि नहीं तो सम्वनदे टूर्यल्स के लिए क्रपे हमारी बैबसाइत पर जाएं",
+      "avg_logprob": -0.4702067122184973
+    },
+    {
+      "start": 4.52,
+      "end": 7.0,
+      "text": " इस टूर्यल के लिए में अप्योग कर रही हूं",
+      "avg_logprob": -0.4702067122184973
+    },
+    {
+      "start": 7.0,
+      "end": 10.92,
+      "text": " उबंटूलिनक्स 12.04, Operating system of",
+      "avg_logprob": -0.4702067122184973
+    }
+  ],
+  "asr_ms": 38797.21957000004,
+  "llm_ms": 2969.9785420000353,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 115.60963900001298,
+  "reply_audio": "artifacts/538a03a0-dc1a-432b-a925-0615c9739afe/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

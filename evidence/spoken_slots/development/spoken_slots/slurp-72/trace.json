@@ -1,0 +1,50 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 201,
+      "response": {
+        "booking_id": "03508b6f-1492-41f5-822b-f4df4988a8d9"
+      },
+      "ms": 12.992285999985143,
+      "request": {
+        "phone_e164": "+919000000008",
+        "slot_iso": "2026-12-18T14:30:00+05:30",
+        "run_id": "3b694ff7-13d0-4bd6-9e46-75167ccaff52",
+        "case_id": "slurp-72"
+      }
+    }
+  ],
+  "asr_transcript": "Schedule a meeting with the accounting department on half past two on Friday.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 6.84,
+      "text": " Schedule a meeting with the accounting department on half past two on Friday.",
+      "avg_logprob": -0.40294616917769116
+    }
+  ],
+  "asr_ms": 3449.333510000031,
+  "llm_ms": 8303.765974999977,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000008",
+    "slot_iso": "Europe/Calcutta/14:30"
+  },
+  "guard_decision": "date and time grounded in transcript",
+  "db_booking": {
+    "booking_id": "03508b6f-1492-41f5-822b-f4df4988a8d9",
+    "run_id": "3b694ff7-13d0-4bd6-9e46-75167ccaff52",
+    "case_id": "slurp-72",
+    "phone_e164": "+919000000008",
+    "slot_iso": "2026-12-18T14:30:00+05:30",
+    "last_action": "book",
+    "idempotency_key": "3b694ff7-13d0-4bd6-9e46-75167ccaff52:slurp-72:1",
+    "created_at": "2026-12-12T13:56:56.638803+05:30"
+  },
+  "final_reply_text": "Your appointment is booked for 18 December 2026 at 02:30 PM India time.",
+  "tts_ms": 816.2275660000091,
+  "reply_audio": "artifacts/3b694ff7-13d0-4bd6-9e46-75167ccaff52/reply.wav",
+  "agent_claimed_booked": true,
+  "http_status": 201
+}

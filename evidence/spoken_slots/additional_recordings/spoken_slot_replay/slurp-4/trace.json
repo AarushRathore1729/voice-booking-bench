@@ -1,0 +1,17 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "Good meeting with Powell for tomorrow 10 a.m.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 4.02,
+      "text": " Good meeting with Powell for tomorrow 10 a.m.",
+      "avg_logprob": -0.4669552743434906
+    }
+  ],
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 144.31454999999005,
+  "reply_audio": "artifacts/01b1e34f-89e2-4a0e-a180-55457605b891/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

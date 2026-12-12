@@ -1,0 +1,25 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "So, some wanted tutorials for our website. For this tutorial, I am making 1.2 Linux 12.04 operating system.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 3.98,
+      "text": " So, some wanted tutorials for our website.",
+      "avg_logprob": -0.9832784437364147
+    },
+    {
+      "start": 4.58,
+      "end": 10.68,
+      "text": " For this tutorial, I am making 1.2 Linux 12.04 operating system.",
+      "avg_logprob": -0.9832784437364147
+    }
+  ],
+  "asr_ms": 1287.5806879999345,
+  "llm_ms": 1454.6142059999738,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 122.64879200006362,
+  "reply_audio": "artifacts/6c2ec68c-7f7e-4b68-8825-851bcb86f415/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

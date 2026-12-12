@@ -1,0 +1,3 @@
+The six English WAVs use FFmpeg's Flite SLT voice. The two Hinglish scheduling WAVs use the Pratham Hindi Piper voice. Their input scripts are in references.json. These eight fixtures are synthesized and are reported separately from the public recordings. Dummy caller phone numbers are injected as session context. They are not part of those scripts. For the rescheduling cases the fixture creates an existing booking in that case's isolated run.
+
+The English reply speaker for the measured run is the Lessac low Piper voice. [Pratham model card](https://huggingface.co/rhasspy/piper-voices/blob/main/hi/hi_IN/pratham/medium/MODEL_CARD) · [Lessac model card](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/lessac/low/MODEL_CARD)

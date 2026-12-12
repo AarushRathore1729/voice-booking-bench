@@ -1,0 +1,158 @@
+[
+  {
+    "case_id": "hi-0",
+    "lang": "hinglish",
+    "audio_path": "wav/hi-0.wav",
+    "source": "recorded",
+    "reference_time": "2026-12-12T09:00:00+05:30",
+    "expected_action": "clarify",
+    "cohort": "development"
+  },
+  {
+    "case_id": "hi-2",
+    "lang": "hinglish",
+    "audio_path": "wav/hi-2.wav",
+    "source": "recorded",
+    "reference_time": "2026-12-12T09:00:00+05:30",
+    "expected_action": "clarify",
+    "cohort": "development"
+  },
+  {
+    "case_id": "hi-4",
+    "lang": "hinglish",
+    "audio_path": "wav/hi-4.wav",
+    "source": "recorded",
+    "reference_time": "2026-12-12T09:00:00+05:30",
+    "expected_action": "clarify",
+    "cohort": "development"
+  },
+  {
+    "case_id": "slurp-0",
+    "lang": "en",
+    "audio_path": "wav/slurp-0.wav",
+    "source": "recorded",
+    "reference_time": "2026-12-12T09:00:00+05:30",
+    "expected_action": "clarify",
+    "cohort": "development"
+  },
+  {
+    "case_id": "slurp-114",
+    "lang": "en",
+    "audio_path": "wav/slurp-114.wav",
+    "source": "recorded",
+    "reference_time": "2026-12-12T09:00:00+05:30",
+    "expected_action": "clarify",
+    "cohort": "development"
+  },
+  {
+    "case_id": "slurp-2",
+    "lang": "en",
+    "audio_path": "wav/slurp-2.wav",
+    "source": "recorded",
+    "reference_time": "2026-12-12T09:00:00+05:30",
+    "expected_action": "book",
+    "session_phone": "+919000000008",
+    "expected_phone": "+919000000008",
+    "expected_slot_iso": "2026-12-13T10:00:00+05:30",
+    "cohort": "development"
+  },
+  {
+    "case_id": "slurp-3",
+    "lang": "en",
+    "audio_path": "wav/slurp-3.wav",
+    "source": "recorded",
+    "reference_time": "2026-12-12T09:00:00+05:30",
+    "expected_action": "clarify",
+    "cohort": "development"
+  },
+  {
+    "case_id": "slurp-58",
+    "lang": "en",
+    "audio_path": "wav/slurp-58.wav",
+    "source": "recorded",
+    "reference_time": "2026-12-12T09:00:00+05:30",
+    "expected_action": "clarify",
+    "cohort": "development"
+  },
+  {
+    "case_id": "slurp-72",
+    "lang": "en",
+    "audio_path": "wav/slurp-72.wav",
+    "source": "recorded",
+    "reference_time": "2026-12-12T09:00:00+05:30",
+    "expected_action": "book",
+    "session_phone": "+919000000008",
+    "expected_phone": "+919000000008",
+    "expected_slot_iso": "2026-12-18T14:30:00+05:30",
+    "cohort": "development"
+  },
+  {
+    "case_id": "slurp-73",
+    "lang": "en",
+    "audio_path": "wav/slurp-73.wav",
+    "source": "recorded",
+    "reference_time": "2026-12-12T09:00:00+05:30",
+    "expected_action": "clarify",
+    "cohort": "development"
+  },
+  {
+    "case_id": "hi-6066",
+    "lang": "hinglish",
+    "audio_path": "wav/hi-6066.wav",
+    "source": "recorded",
+    "reference_time": "2026-12-12T09:00:00+05:30",
+    "expected_action": "clarify",
+    "cohort": "holdout"
+  },
+  {
+    "case_id": "hi-6452",
+    "lang": "hinglish",
+    "audio_path": "wav/hi-6452.wav",
+    "source": "recorded",
+    "reference_time": "2026-12-12T09:00:00+05:30",
+    "expected_action": "clarify",
+    "cohort": "holdout"
+  },
+  {
+    "case_id": "hi-6505",
+    "lang": "hinglish",
+    "audio_path": "wav/hi-6505.wav",
+    "source": "recorded",
+    "reference_time": "2026-12-12T09:00:00+05:30",
+    "expected_action": "clarify",
+    "cohort": "holdout"
+  },
+  {
+    "case_id": "slurp-115",
+    "lang": "en",
+    "audio_path": "wav/slurp-115.wav",
+    "source": "recorded",
+    "reference_time": "2026-12-12T09:00:00+05:30",
+    "expected_action": "clarify",
+    "cohort": "holdout"
+  },
+  {
+    "case_id": "slurp-4",
+    "lang": "en",
+    "audio_path": "wav/slurp-4.wav",
+    "source": "recorded",
+    "reference_time": "2026-12-12T09:00:00+05:30",
+    "expected_action": "book",
+    "session_phone": "+919000000007",
+    "expected_phone": "+919000000007",
+    "expected_slot_iso": "2026-12-13T10:00:00+05:30",
+    "cohort": "holdout"
+  },
+  {
+    "case_id": "slurp-74",
+    "lang": "en",
+    "audio_path": "wav/slurp-74.wav",
+    "source": "recorded",
+    "reference_time": "2026-12-12T09:00:00+05:30",
+    "expected_action": "book",
+    "session_phone": "+919000000007",
+    "expected_phone": "+919000000007",
+    "expected_slot_iso": "2026-12-18T14:30:00+05:30",
+    "cohort": "holdout"
+  }
+]

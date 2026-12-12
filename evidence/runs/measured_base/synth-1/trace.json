@@ -1,0 +1,53 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 422,
+      "response": {
+        "detail": [
+          {
+            "type": "datetime_from_date_parsing",
+            "loc": [
+              "body",
+              "slot_iso"
+            ],
+            "msg": "Input should be a valid datetime or date, invalid character in year",
+            "input": "Europe/Calcutta/2026-12-12T17:00:00+05:30",
+            "ctx": {
+              "error": "invalid character in year"
+            }
+          }
+        ]
+      },
+      "ms": 4.244061999997939,
+      "request": {
+        "phone_e164": "+919000000009",
+        "slot_iso": "Europe/Calcutta/2026-12-12T17:00:00+05:30",
+        "run_id": "5d867eac-9cc1-4c43-9479-f7355ab02864",
+        "case_id": "synth-1"
+      }
+    }
+  ],
+  "asr_transcript": "Please book an appointment for tomorrow at 5 p.m.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 3.22,
+      "text": " Please book an appointment for tomorrow at 5 p.m.",
+      "avg_logprob": -0.4904308398564657
+    }
+  ],
+  "asr_ms": 1089.6888639999815,
+  "llm_ms": 10222.162927,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000009",
+    "slot_iso": "Europe/Calcutta/2026-12-12T17:00:00+05:30"
+  },
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 180.87369400006992,
+  "reply_audio": "artifacts/5d867eac-9cc1-4c43-9479-f7355ab02864/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": 422
+}

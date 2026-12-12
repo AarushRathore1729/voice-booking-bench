@@ -1,0 +1,53 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 422,
+      "response": {
+        "detail": [
+          {
+            "type": "datetime_from_date_parsing",
+            "loc": [
+              "body",
+              "slot_iso"
+            ],
+            "msg": "Input should be a valid datetime or date, invalid character in year",
+            "input": "Europe/Calcutta/2026-12-12T10:00:00+05:30",
+            "ctx": {
+              "error": "invalid character in year"
+            }
+          }
+        ]
+      },
+      "ms": 2.4285319999535204,
+      "request": {
+        "phone_e164": "+919000000008",
+        "slot_iso": "Europe/Calcutta/2026-12-12T10:00:00+05:30",
+        "run_id": "8cc0a448-465d-4d69-af96-67aa5da46ceb",
+        "case_id": "slurp-72"
+      }
+    }
+  ],
+  "asr_transcript": "schedule a meeting with the accounting department on post-parts-2 on Friday.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 6.86,
+      "text": " schedule a meeting with the accounting department on post-parts-2 on Friday.",
+      "avg_logprob": -0.6176151514053345
+    }
+  ],
+  "asr_ms": 1249.119571000051,
+  "llm_ms": 4368.035529999929,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000008",
+    "slot_iso": "Europe/Calcutta/2026-12-12T10:00:00+05:30"
+  },
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 198.66410999998152,
+  "reply_audio": "artifacts/8cc0a448-465d-4d69-af96-67aa5da46ceb/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": 422
+}

@@ -1,0 +1,17 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "बेश में नेस्टेड और मुल्टी लेवल इप श्टेट में के स्पोखन tutorial में आपका स्वागत है, इस tutorial में हम निम्ने के बारे में सीखेंगे.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 9.38,
+      "text": " बेश में नेस्टेड और मुल्टी लेवल इप श्टेट में के स्पोखन tutorial में आपका स्वागत है, इस tutorial में हम निम्ने के बारे में सीखेंगे.",
+      "avg_logprob": -0.3642323729892572
+    }
+  ],
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 851.8685060000166,
+  "reply_audio": "artifacts/664505f6-37f6-4404-8ec0-d0009fa021aa/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

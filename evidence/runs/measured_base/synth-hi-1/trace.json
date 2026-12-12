@@ -1,0 +1,53 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 422,
+      "response": {
+        "detail": [
+          {
+            "type": "datetime_from_date_parsing",
+            "loc": [
+              "body",
+              "slot_iso"
+            ],
+            "msg": "Input should be a valid datetime or date, invalid character in year",
+            "input": "Asia/Kolkata/2026-12-12T09:00:00+05:30",
+            "ctx": {
+              "error": "invalid character in year"
+            }
+          }
+        ]
+      },
+      "ms": 5.5143990000487975,
+      "request": {
+        "phone_e164": "+919000000009",
+        "slot_iso": "Asia/Kolkata/2026-12-12T09:00:00+05:30",
+        "run_id": "5ddbdfe6-681f-4b70-ab31-709ca6163a35",
+        "case_id": "synth-hi-1"
+      }
+    }
+  ],
+  "asr_transcript": "Kalsham 5 baji mirapointment Booker 2",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.7,
+      "text": " Kalsham 5 baji mirapointment Booker 2",
+      "avg_logprob": -0.9782010689377785
+    }
+  ],
+  "asr_ms": 1139.6787529999983,
+  "llm_ms": 5101.267365000012,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000009",
+    "slot_iso": "Asia/Kolkata/2026-12-12T09:00:00+05:30"
+  },
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 236.02760200003559,
+  "reply_audio": "artifacts/5ddbdfe6-681f-4b70-ab31-709ca6163a35/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": 422
+}

@@ -1,0 +1,19 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "Mae'n nhw'n schad yw'r feth yma'r amethyn.",
+  "asr_segments": [
+    {
+      "start": 0.3400000000000001,
+      "end": 2.9,
+      "text": " Mae'n nhw'n schad yw'r feth yma'r amethyn.",
+      "avg_logprob": -1.4238209678576543
+    }
+  ],
+  "asr_ms": 5130.622076000009,
+  "llm_ms": 11562.942706999933,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 224.83207299990227,
+  "reply_audio": "artifacts/5918186a-e930-4d6e-bf83-bd73f92f4428/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

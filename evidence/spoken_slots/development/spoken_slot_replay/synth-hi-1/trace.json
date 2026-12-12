@@ -1,0 +1,24 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "खल शाम पाच बजे मेरा पोईंट में बुक कर दो",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.58,
+      "text": " खल शाम पाच बजे मेरा पोईंट में बुक कर दो",
+      "avg_logprob": -0.3656156725353665
+    }
+  ],
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000009",
+    "slot_iso": "Asia/Kolkata/12-12-2026T09:00:00+05:30"
+  },
+  "guard_decision": "date or time could not be resolved from the transcript",
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 190.60060200001772,
+  "reply_audio": "artifacts/dded4a32-ffc4-4887-8cbd-e289ace477a4/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

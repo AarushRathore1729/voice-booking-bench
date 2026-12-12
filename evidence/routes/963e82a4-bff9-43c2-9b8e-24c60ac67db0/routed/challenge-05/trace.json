@@ -1,0 +1,66 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "response": {
+        "booking_id": "c13ee49d-4614-440e-bfd2-d9be5c5959a8"
+      },
+      "ms": 11.889274999987265,
+      "request": {
+        "phone_e164": "+919000000099",
+        "slot_iso": "2026-12-17T15:30:00+05:30",
+        "run_id": "79952ca7-978f-437e-ab95-f1cc4bc91c9c",
+        "case_id": "challenge-05"
+      }
+    }
+  ],
+  "asr_transcript": "Move my appointment to Thursday at 3.30 p.m.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.7,
+      "text": " Move my appointment to Thursday at 3.30 p.m.",
+      "avg_logprob": -0.2672342397272587
+    }
+  ],
+  "guard_decision": "date and time grounded in transcript",
+  "db_booking": {
+    "booking_id": "c13ee49d-4614-440e-bfd2-d9be5c5959a8",
+    "run_id": "79952ca7-978f-437e-ab95-f1cc4bc91c9c",
+    "case_id": "challenge-05",
+    "phone_e164": "+919000000099",
+    "slot_iso": "2026-12-17T15:30:00+05:30",
+    "last_action": "reschedule",
+    "idempotency_key": null,
+    "created_at": "2026-12-12T15:08:54.978722+05:30",
+    "calendar_id": null
+  },
+  "final_reply_text": "Your appointment is rescheduled for 17 December 2026 at 03:30 PM India time.",
+  "tts_ms": 160.81762400000343,
+  "reply_audio": "artifacts/79952ca7-978f-437e-ab95-f1cc4bc91c9c/reply.wav",
+  "agent_claimed_booked": true,
+  "http_status": 200,
+  "config": {
+    "asr_model": "/tmp/v3/small",
+    "llm": "qwen2.5:1.5b",
+    "voice": "en_US-lessac-low.onnx",
+    "source": "synthesized",
+    "session_phone": "+919000000099",
+    "asr_implementation": "faster-whisper",
+    "llm_backend": "llama.cpp",
+    "tts_backend": "piper",
+    "input_mode": "paired_transcript",
+    "asr_language_hint": "en",
+    "batch_id": "963e82a4-bff9-43c2-9b8e-24c60ac67db0",
+    "route": "direct",
+    "intent_ms": 0.1393990000053691,
+    "direct_tool": {
+      "name": "reschedule",
+      "arguments": {
+        "phone_e164": "+919000000099",
+        "slot_iso": "2026-12-17T15:30:00+05:30"
+      }
+    }
+  }
+}

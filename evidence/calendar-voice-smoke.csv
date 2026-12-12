@@ -1,0 +1,3 @@
+case_id,http_status,final_reply_text,agent_claimed_booked
+challenge-01,201,Your appointment is booked for 16 December 2026 at 10:30 AM India time.,t
+challenge-01,409,That time is already taken. What other time works for you?,f

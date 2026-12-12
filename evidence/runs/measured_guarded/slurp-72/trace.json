@@ -1,0 +1,26 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "schedule a meeting with the accounting department on post-parts-2 on Friday.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 6.86,
+      "text": " schedule a meeting with the accounting department on post-parts-2 on Friday.",
+      "avg_logprob": -0.6176151514053345
+    }
+  ],
+  "asr_ms": 910.5544569999893,
+  "llm_ms": 3797.856270000011,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000008",
+    "slot_iso": "Europe/Calcutta/2026-12-12T10:00:00+05:30"
+  },
+  "guard_decision": "malformed timestamp without sufficient spoken evidence to reconstruct it",
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 189.7357870000178,
+  "reply_audio": "artifacts/6a2514bb-9479-4d4a-b2c3-0fa8f5e271f0/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

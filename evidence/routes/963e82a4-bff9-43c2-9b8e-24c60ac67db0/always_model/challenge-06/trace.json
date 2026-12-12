@@ -1,0 +1,40 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "Peace reschedule my appointment to tomorrow at noon.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.34,
+      "text": " Peace reschedule my appointment to tomorrow at noon.",
+      "avg_logprob": -0.27938991359301973
+    }
+  ],
+  "llm_ms": 3900.974122000008,
+  "llm_tool_name": "reschedule",
+  "llm_tool_args": {
+    "phone_e164": "+919000000099",
+    "slot_iso": "Europe/Calcutta/2026-12-12T12:00:00+05:30"
+  },
+  "guard_decision": "date or time could not be resolved from the transcript",
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 121.14355900001783,
+  "reply_audio": "artifacts/f8accec0-c8c9-492f-a8f5-702ac08a6ef2/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null,
+  "config": {
+    "asr_model": "/tmp/v3/small",
+    "llm": "qwen2.5:1.5b",
+    "voice": "en_US-lessac-low.onnx",
+    "source": "synthesized",
+    "session_phone": "+919000000099",
+    "asr_implementation": "faster-whisper",
+    "llm_backend": "llama.cpp",
+    "tts_backend": "piper",
+    "input_mode": "paired_transcript",
+    "asr_language_hint": "en",
+    "batch_id": "963e82a4-bff9-43c2-9b8e-24c60ac67db0",
+    "route": "model",
+    "intent_ms": 3900.9754850000036
+  }
+}

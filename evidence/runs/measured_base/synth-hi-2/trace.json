@@ -1,0 +1,53 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 422,
+      "response": {
+        "detail": [
+          {
+            "type": "datetime_from_date_parsing",
+            "loc": [
+              "body",
+              "slot_iso"
+            ],
+            "msg": "Input should be a valid datetime or date, invalid character in year",
+            "input": "Europe/Calcutta/2026-12-12T09:00:00+05:30",
+            "ctx": {
+              "error": "invalid character in year"
+            }
+          }
+        ]
+      },
+      "ms": 2.669310999976915,
+      "request": {
+        "phone_e164": "+919000000009",
+        "slot_iso": "Europe/Calcutta/2026-12-12T09:00:00+05:30",
+        "run_id": "bb236859-8487-493b-8571-916a1b376877",
+        "case_id": "synth-hi-2"
+      }
+    }
+  ],
+  "asr_transcript": "My appointment Monday morning Sudha das bajyar ishe dual kardo",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.84,
+      "text": " My appointment Monday morning Sudha das bajyar ishe dual kardo",
+      "avg_logprob": -1.1818295849694147
+    }
+  ],
+  "asr_ms": 2237.4896759999956,
+  "llm_ms": 3883.7463869999738,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000009",
+    "slot_iso": "Europe/Calcutta/2026-12-12T09:00:00+05:30"
+  },
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 104.00319699999727,
+  "reply_audio": "artifacts/bb236859-8487-493b-8571-916a1b376877/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": 422
+}

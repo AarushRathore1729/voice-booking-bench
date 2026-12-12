@@ -1,0 +1,53 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 422,
+      "response": {
+        "detail": [
+          {
+            "type": "datetime_from_date_parsing",
+            "loc": [
+              "body",
+              "slot_iso"
+            ],
+            "msg": "Input should be a valid datetime or date, invalid character in year",
+            "input": "Europe/Calcutta/2026-12-12T18:00:00+05:30",
+            "ctx": {
+              "error": "invalid character in year"
+            }
+          }
+        ]
+      },
+      "ms": 4.583295000088583,
+      "request": {
+        "phone_e164": "+919000000009",
+        "slot_iso": "Europe/Calcutta/2026-12-12T18:00:00+05:30",
+        "run_id": "acd769be-ea7b-43b0-a9d4-2fee461cb326",
+        "case_id": "synth-6"
+      }
+    }
+  ],
+  "asr_transcript": "Please reschedule my appointment for Friday at 6 p.m.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 3.76,
+      "text": " Please reschedule my appointment for Friday at 6 p.m.",
+      "avg_logprob": -0.33865979138542623
+    }
+  ],
+  "asr_ms": 912.3668469999302,
+  "llm_ms": 4908.971817000065,
+  "llm_tool_name": "reschedule",
+  "llm_tool_args": {
+    "phone_e164": "+919000000009",
+    "slot_iso": "Europe/Calcutta/2026-12-12T18:00:00+05:30"
+  },
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 207.16416699997353,
+  "reply_audio": "artifacts/acd769be-ea7b-43b0-a9d4-2fee461cb326/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": 422
+}

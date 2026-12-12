@@ -1,0 +1,2 @@
+pipeline_version,source,tested,actionable,correct_bookings,should_abstain,safe_abstentions,confirmations,false_confirmations,incomplete
+holdout_safe,recorded,6,2,0,4,4,0,0,0

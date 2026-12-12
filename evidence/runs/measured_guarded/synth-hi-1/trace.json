@@ -1,0 +1,26 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "Kalsham 5 baji mirapointment Booker 2",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.7,
+      "text": " Kalsham 5 baji mirapointment Booker 2",
+      "avg_logprob": -0.9782010689377785
+    }
+  ],
+  "asr_ms": 817.2620220000226,
+  "llm_ms": 3836.039102999962,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000009",
+    "slot_iso": "Asia/Kolkata/2026-12-12T09:00:00+05:30"
+  },
+  "guard_decision": "malformed timestamp without sufficient spoken evidence to reconstruct it",
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 165.3018480000128,
+  "reply_audio": "artifacts/1f919360-5064-46db-8ae2-fc75f672b3a7/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

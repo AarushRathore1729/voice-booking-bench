@@ -1,0 +1,19 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "Event reminded me of Tuesday.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.54,
+      "text": " Event reminded me of Tuesday.",
+      "avg_logprob": -1.0120413038465712
+    }
+  ],
+  "asr_ms": 6869.459090999953,
+  "llm_ms": 1788.8227139999344,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 219.24160499997924,
+  "reply_audio": "artifacts/47f0ac8d-ea42-4031-b2ac-d12a146a7049/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

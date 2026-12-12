@@ -1,0 +1,66 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "response": {
+        "booking_id": "51c9ef83-e487-4569-8521-066f99b528c3"
+      },
+      "ms": 17.787900000001855,
+      "request": {
+        "phone_e164": "+919000000099",
+        "slot_iso": "2026-12-13T12:00:00+05:30",
+        "run_id": "bb1a2023-481a-49a6-b623-88c8c5558b7c",
+        "case_id": "challenge-06"
+      }
+    }
+  ],
+  "asr_ms": 3457.500291000002,
+  "asr_transcript": "Peace reschedule my appointment to tomorrow at noon.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.34,
+      "text": " Peace reschedule my appointment to tomorrow at noon.",
+      "avg_logprob": -0.27938991359301973
+    }
+  ],
+  "llm_ms": 2897.690175000008,
+  "llm_tool_name": "reschedule",
+  "llm_tool_args": {
+    "phone_e164": "+919000000099",
+    "slot_iso": "PST-05:30"
+  },
+  "guard_decision": "date and time grounded in transcript",
+  "db_booking": {
+    "booking_id": "51c9ef83-e487-4569-8521-066f99b528c3",
+    "run_id": "bb1a2023-481a-49a6-b623-88c8c5558b7c",
+    "case_id": "challenge-06",
+    "phone_e164": "+919000000099",
+    "slot_iso": "2026-12-13T12:00:00+05:30",
+    "last_action": "reschedule",
+    "idempotency_key": null,
+    "created_at": "2026-12-12T15:08:55.207705+05:30",
+    "calendar_id": null
+  },
+  "final_reply_text": "Your appointment is rescheduled for 13 December 2026 at 12:00 PM India time.",
+  "tts_ms": 228.62615599999003,
+  "reply_audio": "artifacts/bb1a2023-481a-49a6-b623-88c8c5558b7c/reply.wav",
+  "agent_claimed_booked": true,
+  "http_status": 200,
+  "config": {
+    "asr_model": "/tmp/v3/small",
+    "llm": "qwen2.5:1.5b",
+    "voice": "en_US-lessac-low.onnx",
+    "source": "synthesized",
+    "session_phone": "+919000000099",
+    "asr_implementation": "faster-whisper",
+    "llm_backend": "llama.cpp",
+    "tts_backend": "piper",
+    "input_mode": "audio",
+    "asr_language_hint": "en",
+    "batch_id": "963e82a4-bff9-43c2-9b8e-24c60ac67db0",
+    "route": "model",
+    "intent_ms": 2897.6914170000045
+  }
+}

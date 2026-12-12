@@ -1,0 +1,50 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 201,
+      "response": {
+        "booking_id": "b89dc1da-4d52-42eb-9092-eec605f7ce15"
+      },
+      "ms": 24.86071800001355,
+      "request": {
+        "phone_e164": "+919000000009",
+        "slot_iso": "2026-12-13T17:00:00+05:30",
+        "run_id": "0560447c-ffea-41df-9571-148fcf7645db",
+        "case_id": "synth-1"
+      }
+    }
+  ],
+  "asr_transcript": "Please book an appointment for tomorrow at 5 p.m.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 3.22,
+      "text": " Please book an appointment for tomorrow at 5 p.m.",
+      "avg_logprob": -0.4904308398564657
+    }
+  ],
+  "asr_ms": 1002.9674859999886,
+  "llm_ms": 3989.0234700000065,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000009",
+    "slot_iso": "Europe/Calcutta/2026-12-12T17:00:00+05:30"
+  },
+  "guard_decision": "validated against caller evidence",
+  "db_booking": {
+    "booking_id": "b89dc1da-4d52-42eb-9092-eec605f7ce15",
+    "run_id": "0560447c-ffea-41df-9571-148fcf7645db",
+    "case_id": "synth-1",
+    "phone_e164": "+919000000009",
+    "slot_iso": "2026-12-13T17:00:00+05:30",
+    "last_action": "book",
+    "idempotency_key": "0560447c-ffea-41df-9571-148fcf7645db:synth-1:1",
+    "created_at": "2026-12-12T01:53:55.806275+05:30"
+  },
+  "final_reply_text": "Your appointment is booked for 13 December 2026 at 05:00 PM India time.",
+  "tts_ms": 239.66746099995362,
+  "reply_audio": "artifacts/0560447c-ffea-41df-9571-148fcf7645db/reply.wav",
+  "agent_claimed_booked": true,
+  "http_status": 201
+}

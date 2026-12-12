@@ -1,0 +1,53 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 422,
+      "response": {
+        "detail": [
+          {
+            "type": "datetime_from_date_parsing",
+            "loc": [
+              "body",
+              "slot_iso"
+            ],
+            "msg": "Input should be a valid datetime or date, invalid character in year",
+            "input": "Europe/Calcutta/2026-12-12T11:00:00+05:30",
+            "ctx": {
+              "error": "invalid character in year"
+            }
+          }
+        ]
+      },
+      "ms": 4.9602369999774965,
+      "request": {
+        "phone_e164": "+919000000009",
+        "slot_iso": "Europe/Calcutta/2026-12-12T11:00:00+05:30",
+        "run_id": "90e6edbc-1a4f-46a5-9f5a-39e54a75d652",
+        "case_id": "synth-3"
+      }
+    }
+  ],
+  "asr_transcript": "Move my existing appointment to tomorrow at 11am.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 3.28,
+      "text": " Move my existing appointment to tomorrow at 11am.",
+      "avg_logprob": -0.4040462053739108
+    }
+  ],
+  "asr_ms": 897.3930029999337,
+  "llm_ms": 5772.812189999968,
+  "llm_tool_name": "reschedule",
+  "llm_tool_args": {
+    "phone_e164": "+919000000009",
+    "slot_iso": "Europe/Calcutta/2026-12-12T11:00:00+05:30"
+  },
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 305.2518570000302,
+  "reply_audio": "artifacts/90e6edbc-1a4f-46a5-9f5a-39e54a75d652/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": 422
+}

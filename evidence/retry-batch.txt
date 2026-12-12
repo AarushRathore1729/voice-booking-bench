@@ -1,0 +1,3 @@
+batch_id=b3a04a7a-1571-4c75-b828-10fecdd13c81
+unkeyed: 50 timeouts after verified commits, 50 duplicate rows, 100 total rows
+keyed: 50 timeouts after verified commits, 0 duplicate rows, 50 total rows

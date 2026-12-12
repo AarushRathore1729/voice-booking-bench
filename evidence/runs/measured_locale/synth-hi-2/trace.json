@@ -1,0 +1,50 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 201,
+      "response": {
+        "booking_id": "e5066d76-8ce0-427b-9df4-bce1c265c1ab"
+      },
+      "ms": 12.919632999910391,
+      "request": {
+        "phone_e164": "+919000000009",
+        "slot_iso": "2026-12-12T09:00:00+05:30",
+        "run_id": "ff65926d-2a20-4364-a770-1745565c04b8",
+        "case_id": "synth-hi-2"
+      }
+    }
+  ],
+  "asr_transcript": "मेरा अपाईट्मेंट मनदे सुबहा दस भजे रिशे जूल कर दो",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": " मेरा अपाईट्मेंट मनदे सुबहा दस भजे रिशे जूल कर दो",
+      "avg_logprob": -0.4399860953462535
+    }
+  ],
+  "asr_ms": 4869.079043000056,
+  "llm_ms": 4205.7473249999475,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000009",
+    "slot_iso": "2026-12-12T09:00:00+05:30"
+  },
+  "guard_decision": "validated against caller evidence",
+  "db_booking": {
+    "booking_id": "e5066d76-8ce0-427b-9df4-bce1c265c1ab",
+    "run_id": "ff65926d-2a20-4364-a770-1745565c04b8",
+    "case_id": "synth-hi-2",
+    "phone_e164": "+919000000009",
+    "slot_iso": "2026-12-12T09:00:00+05:30",
+    "last_action": "book",
+    "idempotency_key": "ff65926d-2a20-4364-a770-1745565c04b8:synth-hi-2:1",
+    "created_at": "2026-12-12T01:58:44.930392+05:30"
+  },
+  "final_reply_text": "Your appointment is booked for 12 December 2026 at 09:00 AM India time.",
+  "tts_ms": 171.9734900000276,
+  "reply_audio": "artifacts/ff65926d-2a20-4364-a770-1745565c04b8/reply.wav",
+  "agent_claimed_booked": true,
+  "http_status": 201
+}

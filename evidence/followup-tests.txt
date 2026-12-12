@@ -1,0 +1,25 @@
+test_agent_does_not_retry_422 (test_contracts.Contracts.test_agent_does_not_retry_422) ... ok
+test_agent_retries_same_key_and_reads_state (test_contracts.Contracts.test_agent_retries_same_key_and_reads_state) ... ok
+test_invalid_phone (test_contracts.Contracts.test_invalid_phone) ... ok
+test_key_and_fault_gate (test_contracts.Contracts.test_key_and_fault_gate) ... ok
+test_reject_naive_datetime (test_contracts.Contracts.test_reject_naive_datetime) ... ok
+test_synthesized_manifest (test_contracts.Contracts.test_synthesized_manifest) ... ok
+test_change_of_mind (test_guards.EvidenceRules.test_change_of_mind) ... ok
+test_no_invented_phone (test_guards.EvidenceRules.test_no_invented_phone) ... ok
+test_relative_day (test_guards.EvidenceRules.test_relative_day) ... ok
+test_unavailable (test_guards.EvidenceRules.test_unavailable) ... ok
+test_accidental_second_booking (test_guards.SelectedAppointmentTests.test_accidental_second_booking) ... ok
+test_explicit_additional_booking (test_guards.SelectedAppointmentTests.test_explicit_additional_booking) ... ok
+test_concurrent_create_and_conflicting_key (test_postgres.PostgresAPI.test_concurrent_create_and_conflicting_key) ... ok
+test_patch_identity_replay_and_scope (test_postgres.PostgresAPI.test_patch_identity_replay_and_scope) ... ok
+test_ambiguous_negated_and_informational_requests_abstain (test_spoken_slot.SpokenSlotTests.test_ambiguous_negated_and_informational_requests_abstain) ... ok
+test_clear_reschedule_takes_precedence_over_create (test_spoken_slot.SpokenSlotTests.test_clear_reschedule_takes_precedence_over_create) ... ok
+test_english_dotted_time_and_half_hour (test_spoken_slot.SpokenSlotTests.test_english_dotted_time_and_half_hour) ... ok
+test_existing_appointment_requires_explicit_additional_request (test_spoken_slot.SpokenSlotTests.test_existing_appointment_requires_explicit_additional_request) ... ok
+test_hindi_period_and_hour (test_spoken_slot.SpokenSlotTests.test_hindi_period_and_hour) ... ok
+test_time_only_self_correction_keeps_original_day (test_spoken_slot.SpokenSlotTests.test_time_only_self_correction_keeps_original_day) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.390s
+
+OK

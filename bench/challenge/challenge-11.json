@@ -1,0 +1,9 @@
+{
+  "case_id": "challenge-11",
+  "audio_path": "wav/challenge-11.wav",
+  "lang": "en",
+  "source": "synthesized",
+  "reference_time": "2026-12-12T09:00:00+05:30",
+  "expected_action": "clarify",
+  "session_phone": "+919000000099"
+}

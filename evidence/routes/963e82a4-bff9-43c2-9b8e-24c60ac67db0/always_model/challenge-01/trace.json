@@ -1,0 +1,41 @@
+{
+  "http_attempts": [],
+  "asr_ms": 5464.750057999992,
+  "asr_transcript": "Could you book me an appointment for Wednesday at 10.30 in the morning?",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 3.12,
+      "text": " Could you book me an appointment for Wednesday at 10.30 in the morning?",
+      "avg_logprob": -0.13992584692804436
+    }
+  ],
+  "llm_ms": 12291.580887999999,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000099",
+    "slot_iso": "Europe/Calcutta/2026-12-12T10:30:00+05:30"
+  },
+  "guard_decision": "date or time could not be resolved from the transcript",
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 967.1776149999971,
+  "reply_audio": "artifacts/4074c97d-4acf-4f0a-bf60-c015b7b3a357/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null,
+  "config": {
+    "asr_model": "/tmp/v3/small",
+    "llm": "qwen2.5:1.5b",
+    "voice": "en_US-lessac-low.onnx",
+    "source": "synthesized",
+    "session_phone": "+919000000099",
+    "asr_implementation": "faster-whisper",
+    "llm_backend": "llama.cpp",
+    "tts_backend": "piper",
+    "input_mode": "audio",
+    "asr_language_hint": "en",
+    "batch_id": "963e82a4-bff9-43c2-9b8e-24c60ac67db0",
+    "route": "model",
+    "intent_ms": 12291.582850999986
+  }
+}

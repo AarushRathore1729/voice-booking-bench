@@ -1,0 +1,25 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "भी बुकिन को कैसे देखें? प्यनर की इस्थी को कैसे जाचें? और देखेट कैसे करें? मैं स्पोकन तोटोरियल प्र कुछ कहुँँँँँँ.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 6.4,
+      "text": " भी बुकिन को कैसे देखें? प्यनर की इस्थी को कैसे जाचें? और देखेट कैसे करें?",
+      "avg_logprob": -0.460416414804997
+    },
+    {
+      "start": 6.74,
+      "end": 9.34,
+      "text": " मैं स्पोकन तोटोरियल प्र कुछ कहुँँँँँँ.",
+      "avg_logprob": -0.460416414804997
+    }
+  ],
+  "asr_ms": 6949.06558699995,
+  "llm_ms": 10396.310509000159,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 142.16620000001967,
+  "reply_audio": "artifacts/ea175ab7-d49e-4e77-abe9-184c106e61e0/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

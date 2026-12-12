@@ -1,0 +1,51 @@
+{
+  "additional_recordings": {
+    "candidate": {
+      "actionable": 2,
+      "confirmations": 0,
+      "exact_bookings": 0,
+      "false_confirmations": 0,
+      "safe_abstentions": 4,
+      "should_abstain": 4,
+      "tested": 6
+    },
+    "prior": {
+      "actionable": 2,
+      "confirmations": 0,
+      "exact_bookings": 0,
+      "false_confirmations": 0,
+      "safe_abstentions": 4,
+      "should_abstain": 4,
+      "tested": 6
+    }
+  },
+  "development": {
+    "candidate": {
+      "actionable": 9,
+      "confirmations": 6,
+      "exact_bookings": 6,
+      "false_confirmations": 0,
+      "safe_abstentions": 9,
+      "should_abstain": 9,
+      "tested": 18
+    },
+    "prior": {
+      "actionable": 9,
+      "confirmations": 5,
+      "exact_bookings": 5,
+      "false_confirmations": 0,
+      "safe_abstentions": 9,
+      "should_abstain": 9,
+      "tested": 18
+    }
+  },
+  "fresh_audio_smoke": {
+    "actionable": 2,
+    "confirmations": 2,
+    "exact_bookings": 2,
+    "false_confirmations": 0,
+    "safe_abstentions": 1,
+    "should_abstain": 1,
+    "tested": 3
+  }
+}

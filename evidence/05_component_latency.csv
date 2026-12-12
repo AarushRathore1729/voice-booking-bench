@@ -1,0 +1,5 @@
+pipeline_version,clips,asr_p50_ms,asr_p95_ms,llm_p50_ms,llm_p95_ms,tts_p50_ms,tts_p95_ms
+measured_base,18,1169.9,7587.5,4374.0,10423.3,205.8,586.3
+measured_guarded,18,963.0,6062.1,2309.6,4111.1,126.1,565.9
+measured_locale,18,3454.0,35672.9,3970.5,6214.4,168.7,433.8
+measured_safe,18,3646.8,35721.0,4043.9,6351.7,185.5,512.7

@@ -1,0 +1,53 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 422,
+      "response": {
+        "detail": [
+          {
+            "type": "datetime_from_date_parsing",
+            "loc": [
+              "body",
+              "slot_iso"
+            ],
+            "msg": "Input should be a valid datetime or date, invalid character in year",
+            "input": "Europe/Calcutta/2026-12-13T17:00:00+05:30",
+            "ctx": {
+              "error": "invalid character in year"
+            }
+          }
+        ]
+      },
+      "ms": 3.1378529999983584,
+      "request": {
+        "phone_e164": "+91900000001",
+        "slot_iso": "Europe/Calcutta/2026-12-13T17:00:00+05:30",
+        "run_id": "d47bd5b1-c44c-4336-b0e7-f38b09fbeb85",
+        "case_id": "smoke-en-001"
+      }
+    }
+  ],
+  "asr_transcript": "Please look and avoidment tomorrow at 5 p.m. my Indian phone number is 900000001.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 7.64,
+      "text": " Please look and avoidment tomorrow at 5 p.m. my Indian phone number is 900000001.",
+      "avg_logprob": -0.5076751112937927
+    }
+  ],
+  "asr_ms": 1333.9372369999865,
+  "llm_ms": 99623.78876999997,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+91900000001",
+    "slot_iso": "Europe/Calcutta/2026-12-13T17:00:00+05:30"
+  },
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 666.8366729999775,
+  "reply_audio": "artifacts/d47bd5b1-c44c-4336-b0e7-f38b09fbeb85/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": 422
+}

@@ -1,0 +1,26 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "I am unavailable from 4-6 in the evening tomorrow. Mark my calendar.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 3.96,
+      "text": " I am unavailable from 4-6 in the evening tomorrow. Mark my calendar.",
+      "avg_logprob": -0.277905085682869
+    }
+  ],
+  "asr_ms": 3331.9122890000017,
+  "llm_ms": 4113.4537970001475,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919876543210",
+    "slot_iso": "Europe/Calcutta/2026-12-12T18:00:00+05:30"
+  },
+  "guard_decision": "caller stated unavailability",
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 182.5456359999862,
+  "reply_audio": "artifacts/d1efec33-7e6f-41b2-9df4-419710316c7b/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

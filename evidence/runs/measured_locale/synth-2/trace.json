@@ -1,0 +1,26 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "Book my appointment for Monday at 10.30 a.m.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.7,
+      "text": " Book my appointment for Monday at 10.30 a.m.",
+      "avg_logprob": -0.39967660792171955
+    }
+  ],
+  "asr_ms": 3367.948894999927,
+  "llm_ms": 4196.333662999905,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000009",
+    "slot_iso": "Europe/Calcutta/2026-12-12T10:30:00+05:30"
+  },
+  "guard_decision": "malformed timestamp without sufficient spoken evidence to reconstruct it",
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 293.766689999984,
+  "reply_audio": "artifacts/fe55a5c3-cdc1-4937-be93-8ea45cc8b355/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

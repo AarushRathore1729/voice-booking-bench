@@ -1,0 +1,50 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "response": {
+        "booking_id": "30f0bb82-fcbe-4361-b29b-f048ec985eac"
+      },
+      "ms": 14.35674200001813,
+      "request": {
+        "phone_e164": "+919000000009",
+        "slot_iso": "2026-12-13T11:00:00+05:30",
+        "run_id": "a50ca81a-b3bc-4cf1-b889-c9eb8f5aeaec",
+        "case_id": "synth-3"
+      }
+    }
+  ],
+  "asr_transcript": "Move my existing appointment to tomorrow at 11 a.m.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 3.28,
+      "text": " Move my existing appointment to tomorrow at 11 a.m.",
+      "avg_logprob": -0.33711830774943036
+    }
+  ],
+  "asr_ms": 3217.0754280000438,
+  "llm_ms": 3972.469813999851,
+  "llm_tool_name": "reschedule",
+  "llm_tool_args": {
+    "phone_e164": "+919000000009",
+    "slot_iso": "Europe/Calcutta/2026-12-12T11:00:00+05:30"
+  },
+  "guard_decision": "validated against caller evidence",
+  "db_booking": {
+    "booking_id": "30f0bb82-fcbe-4361-b29b-f048ec985eac",
+    "run_id": "a50ca81a-b3bc-4cf1-b889-c9eb8f5aeaec",
+    "case_id": "synth-3",
+    "phone_e164": "+919000000009",
+    "slot_iso": "2026-12-13T11:00:00+05:30",
+    "last_action": "reschedule",
+    "idempotency_key": null,
+    "created_at": "2026-12-12T02:02:25.748557+05:30"
+  },
+  "final_reply_text": "Your appointment is rescheduled for 13 December 2026 at 11:00 AM India time.",
+  "tts_ms": 217.160855000202,
+  "reply_audio": "artifacts/a50ca81a-b3bc-4cf1-b889-c9eb8f5aeaec/reply.wav",
+  "agent_claimed_booked": true,
+  "http_status": 200
+}

@@ -1,0 +1,19 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "And you are making with our cognitive performance at 2.3 P.A.F.A.F.A.F.A.F.A.F.A.F.A.F.A.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 5.66,
+      "text": " And you are making with our cognitive performance at 2.3 P.A.F.A.F.A.F.A.F.A.F.A.F.A.F.A.",
+      "avg_logprob": -0.6488635032734973
+    }
+  ],
+  "asr_ms": 1200.1120740000033,
+  "llm_ms": 4379.985132999991,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 204.47331299999405,
+  "reply_audio": "artifacts/f9248d2a-feeb-4a68-bc0a-8f6b63bfb602/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

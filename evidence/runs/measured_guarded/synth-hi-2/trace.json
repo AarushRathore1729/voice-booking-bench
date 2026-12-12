@@ -1,0 +1,50 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 201,
+      "response": {
+        "booking_id": "56963e93-af10-4447-9be9-41c8ece17d97"
+      },
+      "ms": 17.244179000044824,
+      "request": {
+        "phone_e164": "+919000000009",
+        "slot_iso": "2026-12-14T09:00:00+05:30",
+        "run_id": "cb93b0fc-751a-4ef3-92f2-a804c41c763e",
+        "case_id": "synth-hi-2"
+      }
+    }
+  ],
+  "asr_transcript": "My appointment Monday morning, Subhadas Bajay Rishad Yulkardo",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.86,
+      "text": " My appointment Monday morning, Subhadas Bajay Rishad Yulkardo",
+      "avg_logprob": -1.1602113360450381
+    }
+  ],
+  "asr_ms": 2310.4301309999755,
+  "llm_ms": 3944.304281999962,
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919000000009",
+    "slot_iso": "2026-12-12T09:00:00+05:30"
+  },
+  "guard_decision": "validated against caller evidence",
+  "db_booking": {
+    "booking_id": "56963e93-af10-4447-9be9-41c8ece17d97",
+    "run_id": "cb93b0fc-751a-4ef3-92f2-a804c41c763e",
+    "case_id": "synth-hi-2",
+    "phone_e164": "+919000000009",
+    "slot_iso": "2026-12-14T09:00:00+05:30",
+    "last_action": "book",
+    "idempotency_key": "cb93b0fc-751a-4ef3-92f2-a804c41c763e:synth-hi-2:1",
+    "created_at": "2026-12-12T01:54:26.385504+05:30"
+  },
+  "final_reply_text": "Your appointment is booked for 14 December 2026 at 09:00 AM India time.",
+  "tts_ms": 504.71520300004613,
+  "reply_audio": "artifacts/cb93b0fc-751a-4ef3-92f2-a804c41c763e/reply.wav",
+  "agent_claimed_booked": true,
+  "http_status": 201
+}

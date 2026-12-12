@@ -1,0 +1,19 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "NESTRED & Martillevuel Frisstatement & Frij",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 6.22,
+      "text": " NESTRED & Martillevuel Frisstatement & Frij",
+      "avg_logprob": -3.6037243843078612
+    }
+  ],
+  "asr_ms": 11859.097126000052,
+  "llm_ms": 984.4964330000039,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 912.8207780000821,
+  "reply_audio": "artifacts/d6222a01-0284-4230-8831-5187a0c8991e/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

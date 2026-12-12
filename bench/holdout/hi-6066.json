@@ -1,0 +1,8 @@
+{
+  "case_id": "hi-6066",
+  "lang": "hinglish",
+  "audio_path": "../public/wav/hi-6066.wav",
+  "source": "recorded",
+  "reference_time": "2026-12-12T09:00:00+05:30",
+  "expected_action": "clarify"
+}

@@ -1,0 +1,4542 @@
+[
+  {
+    "run_id": "080f23c7-0470-4688-b474-b02adb7de855",
+    "case_id": "timeout-demo",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "080f23c7-0470-4688-b474-b02adb7de855",
+      "target": null,
+      "case_id": "timeout-demo",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "98e08460-2a9f-435e-9551-0cec09bc40f7"
+    },
+    "original_success": true,
+    "latency_ms": 6.43365499996662
+  },
+  {
+    "run_id": "080f23c7-0470-4688-b474-b02adb7de855",
+    "case_id": "timeout-demo",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "080f23c7-0470-4688-b474-b02adb7de855",
+      "target": null,
+      "case_id": "timeout-demo",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "832e31d6-5ae1-49a0-90c6-da4e3fa1b881"
+    },
+    "original_success": true,
+    "latency_ms": 12.302401999988888
+  },
+  {
+    "run_id": "080f23c7-0470-4688-b474-b02adb7de855",
+    "case_id": "timeout-demo",
+    "attempt_no": 1,
+    "idempotency_key": "080f23c7-0470-4688-b474-b02adb7de855:1:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "080f23c7-0470-4688-b474-b02adb7de855",
+      "target": null,
+      "case_id": "timeout-demo",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "c238c9ed-6322-4cfe-9ba5-55804a26834d"
+    },
+    "original_success": true,
+    "latency_ms": 23.31516899999997
+  },
+  {
+    "run_id": "080f23c7-0470-4688-b474-b02adb7de855",
+    "case_id": "timeout-demo",
+    "attempt_no": 2,
+    "idempotency_key": "080f23c7-0470-4688-b474-b02adb7de855:1:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "080f23c7-0470-4688-b474-b02adb7de855",
+      "target": null,
+      "case_id": "timeout-demo",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "c238c9ed-6322-4cfe-9ba5-55804a26834d"
+    },
+    "original_success": false,
+    "latency_ms": 8.204991000013706
+  },
+  {
+    "run_id": "0560447c-ffea-41df-9571-148fcf7645db",
+    "case_id": "synth-1",
+    "attempt_no": 1,
+    "idempotency_key": "0560447c-ffea-41df-9571-148fcf7645db:synth-1:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "0560447c-ffea-41df-9571-148fcf7645db",
+      "target": null,
+      "case_id": "synth-1",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "b89dc1da-4d52-42eb-9092-eec605f7ce15"
+    },
+    "original_success": true,
+    "latency_ms": 16.92850400002044
+  },
+  {
+    "run_id": "db7ee5bc-f191-4211-91be-bded3863137e",
+    "case_id": "synth-3",
+    "attempt_no": 1,
+    "idempotency_key": "db7ee5bc-f191-4211-91be-bded3863137e:synth-3:1",
+    "request_payload": {
+      "action": "reschedule",
+      "run_id": "db7ee5bc-f191-4211-91be-bded3863137e",
+      "target": "d9d23723-395d-478d-b388-35551717011b",
+      "case_id": "synth-3",
+      "slot_iso": "2026-12-13T05:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "d9d23723-395d-478d-b388-35551717011b"
+    },
+    "original_success": true,
+    "latency_ms": 15.436877999945864
+  },
+  {
+    "run_id": "5ae3816e-2610-46be-956c-440878330453",
+    "case_id": "synth-6",
+    "attempt_no": 1,
+    "idempotency_key": "5ae3816e-2610-46be-956c-440878330453:synth-6:1",
+    "request_payload": {
+      "action": "reschedule",
+      "run_id": "5ae3816e-2610-46be-956c-440878330453",
+      "target": "e4385dc8-da14-4b52-9a57-6a976ff6ed9c",
+      "case_id": "synth-6",
+      "slot_iso": "2026-12-18T12:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "e4385dc8-da14-4b52-9a57-6a976ff6ed9c"
+    },
+    "original_success": true,
+    "latency_ms": 17.707367000070917
+  },
+  {
+    "run_id": "cb93b0fc-751a-4ef3-92f2-a804c41c763e",
+    "case_id": "synth-hi-2",
+    "attempt_no": 1,
+    "idempotency_key": "cb93b0fc-751a-4ef3-92f2-a804c41c763e:synth-hi-2:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "cb93b0fc-751a-4ef3-92f2-a804c41c763e",
+      "target": null,
+      "case_id": "synth-hi-2",
+      "slot_iso": "2026-12-14T03:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "56963e93-af10-4447-9be9-41c8ece17d97"
+    },
+    "original_success": true,
+    "latency_ms": 10.943302999976368
+  },
+  {
+    "run_id": "11aa8aec-1909-45b9-a830-575b19d267c3",
+    "case_id": "slurp-2",
+    "attempt_no": 1,
+    "idempotency_key": "11aa8aec-1909-45b9-a830-575b19d267c3:slurp-2:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "11aa8aec-1909-45b9-a830-575b19d267c3",
+      "target": null,
+      "case_id": "slurp-2",
+      "slot_iso": "2026-12-13T04:30:00+00:00",
+      "phone_e164": "+919000000008"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "e3026405-171d-4568-be55-b57d76467a52"
+    },
+    "original_success": true,
+    "latency_ms": 9.904940000069473
+  },
+  {
+    "run_id": "9255ad64-2503-487d-b2db-777164af4ca0",
+    "case_id": "synth-1",
+    "attempt_no": 1,
+    "idempotency_key": "9255ad64-2503-487d-b2db-777164af4ca0:synth-1:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "9255ad64-2503-487d-b2db-777164af4ca0",
+      "target": null,
+      "case_id": "synth-1",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "04f79f5c-8fcd-47f6-a229-582d9efa8529"
+    },
+    "original_success": true,
+    "latency_ms": 16.9842630000403
+  },
+  {
+    "run_id": "2bdd31de-276b-4b9d-9494-e1a198ba36de",
+    "case_id": "synth-3",
+    "attempt_no": 1,
+    "idempotency_key": "2bdd31de-276b-4b9d-9494-e1a198ba36de:synth-3:1",
+    "request_payload": {
+      "action": "reschedule",
+      "run_id": "2bdd31de-276b-4b9d-9494-e1a198ba36de",
+      "target": "8d4181cf-dde9-4e33-8b39-191eddbe20ae",
+      "case_id": "synth-3",
+      "slot_iso": "2026-12-13T05:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "8d4181cf-dde9-4e33-8b39-191eddbe20ae"
+    },
+    "original_success": true,
+    "latency_ms": 9.402475000115373
+  },
+  {
+    "run_id": "1f74312c-9d70-4408-a4b8-d6532052af43",
+    "case_id": "synth-4",
+    "attempt_no": 1,
+    "idempotency_key": "1f74312c-9d70-4408-a4b8-d6532052af43:synth-4:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "1f74312c-9d70-4408-a4b8-d6532052af43",
+      "target": null,
+      "case_id": "synth-4",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "43be70e4-ce37-487c-8245-5d92c9f5c309"
+    },
+    "original_success": true,
+    "latency_ms": 11.782365999806643
+  },
+  {
+    "run_id": "0b0519e2-a6ed-4bd0-9f38-4abcc8548331",
+    "case_id": "synth-6",
+    "attempt_no": 1,
+    "idempotency_key": "0b0519e2-a6ed-4bd0-9f38-4abcc8548331:synth-6:1",
+    "request_payload": {
+      "action": "reschedule",
+      "run_id": "0b0519e2-a6ed-4bd0-9f38-4abcc8548331",
+      "target": "67e1768e-aade-4d19-8ab2-32c20a6f3689",
+      "case_id": "synth-6",
+      "slot_iso": "2026-12-18T12:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "67e1768e-aade-4d19-8ab2-32c20a6f3689"
+    },
+    "original_success": true,
+    "latency_ms": 16.8345719998797
+  },
+  {
+    "run_id": "ff65926d-2a20-4364-a770-1745565c04b8",
+    "case_id": "synth-hi-2",
+    "attempt_no": 1,
+    "idempotency_key": "ff65926d-2a20-4364-a770-1745565c04b8:synth-hi-2:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "ff65926d-2a20-4364-a770-1745565c04b8",
+      "target": null,
+      "case_id": "synth-hi-2",
+      "slot_iso": "2026-12-12T03:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "e5066d76-8ce0-427b-9df4-bce1c265c1ab"
+    },
+    "original_success": true,
+    "latency_ms": 8.354724000128044
+  },
+  {
+    "run_id": "74d86eed-ce2b-4c4d-b238-eada2db83772",
+    "case_id": "slurp-2",
+    "attempt_no": 1,
+    "idempotency_key": "74d86eed-ce2b-4c4d-b238-eada2db83772:slurp-2:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "74d86eed-ce2b-4c4d-b238-eada2db83772",
+      "target": null,
+      "case_id": "slurp-2",
+      "slot_iso": "2026-12-13T04:30:00+00:00",
+      "phone_e164": "+919000000008"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "a50210b6-8743-4eec-86db-834b130cbc04"
+    },
+    "original_success": true,
+    "latency_ms": 10.76690900003996
+  },
+  {
+    "run_id": "dc8cc88b-f13e-48c7-9727-c3e4c191dbce",
+    "case_id": "synth-1",
+    "attempt_no": 1,
+    "idempotency_key": "dc8cc88b-f13e-48c7-9727-c3e4c191dbce:synth-1:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "dc8cc88b-f13e-48c7-9727-c3e4c191dbce",
+      "target": null,
+      "case_id": "synth-1",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "6c90aef5-718d-4711-83c4-f15b0e4ef128"
+    },
+    "original_success": true,
+    "latency_ms": 9.154910999995991
+  },
+  {
+    "run_id": "a50ca81a-b3bc-4cf1-b889-c9eb8f5aeaec",
+    "case_id": "synth-3",
+    "attempt_no": 1,
+    "idempotency_key": "a50ca81a-b3bc-4cf1-b889-c9eb8f5aeaec:synth-3:1",
+    "request_payload": {
+      "action": "reschedule",
+      "run_id": "a50ca81a-b3bc-4cf1-b889-c9eb8f5aeaec",
+      "target": "30f0bb82-fcbe-4361-b29b-f048ec985eac",
+      "case_id": "synth-3",
+      "slot_iso": "2026-12-13T05:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "30f0bb82-fcbe-4361-b29b-f048ec985eac"
+    },
+    "original_success": true,
+    "latency_ms": 8.461256999908073
+  },
+  {
+    "run_id": "ab189ab0-38d5-4058-bb4a-368c38611a6e",
+    "case_id": "synth-4",
+    "attempt_no": 1,
+    "idempotency_key": "ab189ab0-38d5-4058-bb4a-368c38611a6e:synth-4:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "ab189ab0-38d5-4058-bb4a-368c38611a6e",
+      "target": null,
+      "case_id": "synth-4",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "e6da6558-bcae-4a23-b2f3-065d7e08b98c"
+    },
+    "original_success": true,
+    "latency_ms": 11.135323999951652
+  },
+  {
+    "run_id": "9e7f5767-b056-4c06-9453-cd268ee14c71",
+    "case_id": "synth-6",
+    "attempt_no": 1,
+    "idempotency_key": "9e7f5767-b056-4c06-9453-cd268ee14c71:synth-6:1",
+    "request_payload": {
+      "action": "reschedule",
+      "run_id": "9e7f5767-b056-4c06-9453-cd268ee14c71",
+      "target": "67527d1f-0fd0-4038-83d6-96eb3fc58278",
+      "case_id": "synth-6",
+      "slot_iso": "2026-12-18T12:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "67527d1f-0fd0-4038-83d6-96eb3fc58278"
+    },
+    "original_success": true,
+    "latency_ms": 9.036564000098224
+  },
+  {
+    "run_id": "93b39eba-6e4c-4ac3-8805-a8c28651d7c5",
+    "case_id": "slurp-72",
+    "attempt_no": 1,
+    "idempotency_key": "93b39eba-6e4c-4ac3-8805-a8c28651d7c5:slurp-72:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "93b39eba-6e4c-4ac3-8805-a8c28651d7c5",
+      "target": null,
+      "case_id": "slurp-72",
+      "slot_iso": "2026-12-18T09:00:00+00:00",
+      "phone_e164": "+919000000008"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "a6185b5a-116c-47f0-bb7b-4a41eac2669a"
+    },
+    "original_success": true,
+    "latency_ms": 7.583861000000525
+  },
+  {
+    "run_id": "5c3bb3bf-1e90-46fc-8d80-82d7aa88ee04",
+    "case_id": "synth-1",
+    "attempt_no": 1,
+    "idempotency_key": "5c3bb3bf-1e90-46fc-8d80-82d7aa88ee04:synth-1:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "5c3bb3bf-1e90-46fc-8d80-82d7aa88ee04",
+      "target": null,
+      "case_id": "synth-1",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "371b83a0-0af2-4dc4-9383-cf1c3efa7859"
+    },
+    "original_success": true,
+    "latency_ms": 9.339350000004742
+  },
+  {
+    "run_id": "d4219228-fe3f-45e4-9902-67d520403e55",
+    "case_id": "synth-2",
+    "attempt_no": 1,
+    "idempotency_key": "d4219228-fe3f-45e4-9902-67d520403e55:synth-2:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "d4219228-fe3f-45e4-9902-67d520403e55",
+      "target": null,
+      "case_id": "synth-2",
+      "slot_iso": "2026-12-14T05:00:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "6b1b3ba2-57dd-47c9-9a67-075e6ab4f7ba"
+    },
+    "original_success": true,
+    "latency_ms": 6.293609000010747
+  },
+  {
+    "run_id": "3ab5e88a-e375-4e6a-a3df-3cbdc2bda127",
+    "case_id": "synth-3",
+    "attempt_no": 1,
+    "idempotency_key": "3ab5e88a-e375-4e6a-a3df-3cbdc2bda127:synth-3:1",
+    "request_payload": {
+      "action": "reschedule",
+      "run_id": "3ab5e88a-e375-4e6a-a3df-3cbdc2bda127",
+      "target": "fdb79007-0e16-4f97-b26c-d14d6d69ff25",
+      "case_id": "synth-3",
+      "slot_iso": "2026-12-13T05:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "fdb79007-0e16-4f97-b26c-d14d6d69ff25"
+    },
+    "original_success": true,
+    "latency_ms": 13.810997999996744
+  },
+  {
+    "run_id": "c4875e4a-c371-4739-a8ed-aca0b84fe441",
+    "case_id": "synth-4",
+    "attempt_no": 1,
+    "idempotency_key": "c4875e4a-c371-4739-a8ed-aca0b84fe441:synth-4:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "c4875e4a-c371-4739-a8ed-aca0b84fe441",
+      "target": null,
+      "case_id": "synth-4",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "496d8242-d140-42ec-8170-993da2d02bf4"
+    },
+    "original_success": true,
+    "latency_ms": 7.813717999965775
+  },
+  {
+    "run_id": "b76d3f02-8135-492d-89f5-ed9be5cba2c1",
+    "case_id": "synth-6",
+    "attempt_no": 1,
+    "idempotency_key": "b76d3f02-8135-492d-89f5-ed9be5cba2c1:synth-6:1",
+    "request_payload": {
+      "action": "reschedule",
+      "run_id": "b76d3f02-8135-492d-89f5-ed9be5cba2c1",
+      "target": "f7346506-a22d-499e-811d-4f29d7def3b4",
+      "case_id": "synth-6",
+      "slot_iso": "2026-12-18T12:30:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "f7346506-a22d-499e-811d-4f29d7def3b4"
+    },
+    "original_success": true,
+    "latency_ms": 5.3645389999701365
+  },
+  {
+    "run_id": "462eac65-e9c5-40cf-b91b-18c62f4e6d23",
+    "case_id": "synth-2",
+    "attempt_no": 1,
+    "idempotency_key": "462eac65-e9c5-40cf-b91b-18c62f4e6d23:synth-2:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "462eac65-e9c5-40cf-b91b-18c62f4e6d23",
+      "target": null,
+      "case_id": "synth-2",
+      "slot_iso": "2026-12-14T05:00:00+00:00",
+      "phone_e164": "+919000000009"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "d51ffd56-ebe4-41e1-ae2d-a5c6a45fda03"
+    },
+    "original_success": true,
+    "latency_ms": 13.25075500000139
+  },
+  {
+    "run_id": "3b694ff7-13d0-4bd6-9e46-75167ccaff52",
+    "case_id": "slurp-72",
+    "attempt_no": 1,
+    "idempotency_key": "3b694ff7-13d0-4bd6-9e46-75167ccaff52:slurp-72:1",
+    "request_payload": {
+      "action": "book",
+      "run_id": "3b694ff7-13d0-4bd6-9e46-75167ccaff52",
+      "target": null,
+      "case_id": "slurp-72",
+      "slot_iso": "2026-12-18T09:00:00+00:00",
+      "phone_e164": "+919000000008"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "03508b6f-1492-41f5-822b-f4df4988a8d9"
+    },
+    "original_success": true,
+    "latency_ms": 9.065298999985316
+  },
+  {
+    "run_id": "e0120dac-8055-43bc-8901-6204534c1bed",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "e0120dac-8055-43bc-8901-6204534c1bed",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "910f90c9-e452-4e25-a9b6-58694189be2e"
+    },
+    "original_success": true,
+    "latency_ms": 18.322606999959135
+  },
+  {
+    "run_id": "dfb2bc87-1215-40f7-acb6-5180f8182dba",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "dfb2bc87-1215-40f7-acb6-5180f8182dba",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "7d63996e-c9c3-4276-91d3-029ff96cec66"
+    },
+    "original_success": true,
+    "latency_ms": 16.17214899999908
+  },
+  {
+    "run_id": "6f97d9fe-51ca-46d7-996c-8df0a08efa11",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "6f97d9fe-51ca-46d7-996c-8df0a08efa11",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "be9e3f3f-fb5b-4121-83cb-109e38417160"
+    },
+    "original_success": true,
+    "latency_ms": 15.330403999996634
+  },
+  {
+    "run_id": "fc69a344-99f8-4d5c-8e31-6d6658ceed60",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "fc69a344-99f8-4d5c-8e31-6d6658ceed60",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "e6f995b1-d3a4-4ad1-8801-38db496e8b75"
+    },
+    "original_success": true,
+    "latency_ms": 12.193603999946845
+  },
+  {
+    "run_id": "74943c81-fe99-42ca-bb09-aa0e20ce71a9",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "74943c81-fe99-42ca-bb09-aa0e20ce71a9",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "17ac9d02-890c-40ba-bd85-dd0ba8f3d7dd"
+    },
+    "original_success": true,
+    "latency_ms": 9.6771500000159
+  },
+  {
+    "run_id": "f52eedf4-152e-44a8-be4a-8ced4ac6c766",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "f52eedf4-152e-44a8-be4a-8ced4ac6c766",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "a166af0c-e24f-4aa6-9e2d-ef7d3a9dfc6e"
+    },
+    "original_success": true,
+    "latency_ms": 8.899906999999985
+  },
+  {
+    "run_id": "7c9ae9f8-a2aa-4e03-ba6e-d4359437d346",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "7c9ae9f8-a2aa-4e03-ba6e-d4359437d346",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "85d6f8a6-dda5-4737-8da6-d36c5f4d50de"
+    },
+    "original_success": true,
+    "latency_ms": 11.45808000001125
+  },
+  {
+    "run_id": "40aed09d-22f4-4724-8341-686e6d110b91",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "40aed09d-22f4-4724-8341-686e6d110b91",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "4f468459-5729-48f5-961e-da6206d9f497"
+    },
+    "original_success": true,
+    "latency_ms": 14.192503000003853
+  },
+  {
+    "run_id": "dfb2bc87-1215-40f7-acb6-5180f8182dba",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "dfb2bc87-1215-40f7-acb6-5180f8182dba",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "ac3a1b00-97d9-446d-a500-67d3bad48492"
+    },
+    "original_success": true,
+    "latency_ms": 13.20665299999746
+  },
+  {
+    "run_id": "f52eedf4-152e-44a8-be4a-8ced4ac6c766",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "f52eedf4-152e-44a8-be4a-8ced4ac6c766",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "38759115-10b3-4a8d-8dd4-ef897e90a73a"
+    },
+    "original_success": true,
+    "latency_ms": 16.123299000014413
+  },
+  {
+    "run_id": "e0120dac-8055-43bc-8901-6204534c1bed",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "e0120dac-8055-43bc-8901-6204534c1bed",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "0517b45d-86ba-4463-8890-9afdbfce7723"
+    },
+    "original_success": true,
+    "latency_ms": 11.279639999997926
+  },
+  {
+    "run_id": "6f97d9fe-51ca-46d7-996c-8df0a08efa11",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "6f97d9fe-51ca-46d7-996c-8df0a08efa11",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "4de308df-2cbd-428b-8bf2-d75e68c09a66"
+    },
+    "original_success": true,
+    "latency_ms": 11.865346999968551
+  },
+  {
+    "run_id": "fc69a344-99f8-4d5c-8e31-6d6658ceed60",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "fc69a344-99f8-4d5c-8e31-6d6658ceed60",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "083a81a9-9aa2-4d4f-bdda-fe53834d671f"
+    },
+    "original_success": true,
+    "latency_ms": 13.318572999992284
+  },
+  {
+    "run_id": "7c9ae9f8-a2aa-4e03-ba6e-d4359437d346",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "7c9ae9f8-a2aa-4e03-ba6e-d4359437d346",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "0beb814c-a440-45c2-98bb-c25d2975d84a"
+    },
+    "original_success": true,
+    "latency_ms": 9.960765000016636
+  },
+  {
+    "run_id": "74943c81-fe99-42ca-bb09-aa0e20ce71a9",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "74943c81-fe99-42ca-bb09-aa0e20ce71a9",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "4267fb31-91c2-41b7-8abc-275072b2a621"
+    },
+    "original_success": true,
+    "latency_ms": 9.43746400002965
+  },
+  {
+    "run_id": "40aed09d-22f4-4724-8341-686e6d110b91",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "40aed09d-22f4-4724-8341-686e6d110b91",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "13383696-a2c8-4a30-a3f8-dd7f17dacdeb"
+    },
+    "original_success": true,
+    "latency_ms": 29.807572999970944
+  },
+  {
+    "run_id": "d88cef05-01e2-403d-9aed-0fef5875a167",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "d88cef05-01e2-403d-9aed-0fef5875a167",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "43dad68c-31f2-4163-86c6-fa4c073cbe2b"
+    },
+    "original_success": true,
+    "latency_ms": 23.24786799999856
+  },
+  {
+    "run_id": "6c94ec91-4911-42d8-add8-f3ac1ab6a6a8",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "6c94ec91-4911-42d8-add8-f3ac1ab6a6a8",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "8e951416-5a75-4b12-8ce3-85c5cb73c5bb"
+    },
+    "original_success": true,
+    "latency_ms": 22.820361000015055
+  },
+  {
+    "run_id": "071beb43-5f9e-4f9b-9499-6436c32ef962",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "071beb43-5f9e-4f9b-9499-6436c32ef962",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "d0870322-f836-4d0a-ba54-e7e4a1c5baad"
+    },
+    "original_success": true,
+    "latency_ms": 21.453885000028095
+  },
+  {
+    "run_id": "bfae0793-a0b0-4d36-bb45-880d73abb109",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "bfae0793-a0b0-4d36-bb45-880d73abb109",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "f1f5710b-9379-4b10-a41d-98d5df6b8cbe"
+    },
+    "original_success": true,
+    "latency_ms": 20.792082000014034
+  },
+  {
+    "run_id": "491d0378-7b93-4050-98da-963803f2e133",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "491d0378-7b93-4050-98da-963803f2e133",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "9968b28b-992f-4f87-9706-69016c9d000b"
+    },
+    "original_success": true,
+    "latency_ms": 11.451507000003858
+  },
+  {
+    "run_id": "39c82001-53bd-4aeb-92cb-2e87884ed153",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "39c82001-53bd-4aeb-92cb-2e87884ed153",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "5fd5298a-a10d-414d-b70e-04db5069d03a"
+    },
+    "original_success": true,
+    "latency_ms": 22.2181539999724
+  },
+  {
+    "run_id": "9cf8992a-23ae-44bf-942e-61a4538e5ea5",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "9cf8992a-23ae-44bf-942e-61a4538e5ea5",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "72eeb504-76a0-4504-b5cf-c3bb425ece2c"
+    },
+    "original_success": true,
+    "latency_ms": 29.232109000020046
+  },
+  {
+    "run_id": "8dcf741d-e2be-40af-8b00-bd2a12d3e618",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "8dcf741d-e2be-40af-8b00-bd2a12d3e618",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "0ac4d9de-b2ee-485c-b8c5-6b7fc8e3363a"
+    },
+    "original_success": true,
+    "latency_ms": 16.01446200004375
+  },
+  {
+    "run_id": "39c82001-53bd-4aeb-92cb-2e87884ed153",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "39c82001-53bd-4aeb-92cb-2e87884ed153",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "52bb32a1-b730-4fe5-9d77-b466c657f81b"
+    },
+    "original_success": true,
+    "latency_ms": 8.536813999967308
+  },
+  {
+    "run_id": "d88cef05-01e2-403d-9aed-0fef5875a167",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "d88cef05-01e2-403d-9aed-0fef5875a167",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "feddf3f7-b7a6-46e8-8849-9da6495ac919"
+    },
+    "original_success": true,
+    "latency_ms": 16.561494000029597
+  },
+  {
+    "run_id": "6c94ec91-4911-42d8-add8-f3ac1ab6a6a8",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "6c94ec91-4911-42d8-add8-f3ac1ab6a6a8",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "6e746c67-575b-4d2d-a5fd-78723b824606"
+    },
+    "original_success": true,
+    "latency_ms": 11.208217999978842
+  },
+  {
+    "run_id": "bfae0793-a0b0-4d36-bb45-880d73abb109",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "bfae0793-a0b0-4d36-bb45-880d73abb109",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "0f6fa1bb-728c-4f6b-a166-8a60f9f05c28"
+    },
+    "original_success": true,
+    "latency_ms": 7.472956000015074
+  },
+  {
+    "run_id": "491d0378-7b93-4050-98da-963803f2e133",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "491d0378-7b93-4050-98da-963803f2e133",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "16ac45b9-e5b1-434c-83c9-c48b0c381fe4"
+    },
+    "original_success": true,
+    "latency_ms": 9.15458200000785
+  },
+  {
+    "run_id": "071beb43-5f9e-4f9b-9499-6436c32ef962",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "071beb43-5f9e-4f9b-9499-6436c32ef962",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "5586aefc-4a7e-47cb-8803-e16aa8e4612c"
+    },
+    "original_success": true,
+    "latency_ms": 7.067793000032907
+  },
+  {
+    "run_id": "9cf8992a-23ae-44bf-942e-61a4538e5ea5",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "9cf8992a-23ae-44bf-942e-61a4538e5ea5",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "05bc4320-3c3b-496b-83a5-295d38183d2f"
+    },
+    "original_success": true,
+    "latency_ms": 10.771414000032564
+  },
+  {
+    "run_id": "8dcf741d-e2be-40af-8b00-bd2a12d3e618",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "8dcf741d-e2be-40af-8b00-bd2a12d3e618",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "150034e3-62aa-463e-9bac-2e4a4e9661e6"
+    },
+    "original_success": true,
+    "latency_ms": 7.674236000013934
+  },
+  {
+    "run_id": "e3d7c7b2-7123-40b9-9354-a57f419b87f0",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "e3d7c7b2-7123-40b9-9354-a57f419b87f0",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "aa9d17fb-2d7f-4440-9717-d6533300933b"
+    },
+    "original_success": true,
+    "latency_ms": 13.488724000012553
+  },
+  {
+    "run_id": "af995f09-c0bd-4fa7-9142-9b7f1cee8fda",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "af995f09-c0bd-4fa7-9142-9b7f1cee8fda",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "9c13ef0f-cdf5-43c0-b8a9-a9b9ba30e668"
+    },
+    "original_success": true,
+    "latency_ms": 19.279441999970004
+  },
+  {
+    "run_id": "bea4f08d-73f5-4463-a604-a7e644a50464",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "bea4f08d-73f5-4463-a604-a7e644a50464",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "2738b3f2-34ec-4936-bbf3-260bec359060"
+    },
+    "original_success": true,
+    "latency_ms": 10.654799000008097
+  },
+  {
+    "run_id": "285dee58-3d45-4201-9cff-3e999886033e",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "285dee58-3d45-4201-9cff-3e999886033e",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "408977c1-61e0-40b8-86c0-9e8662d549f3"
+    },
+    "original_success": true,
+    "latency_ms": 14.839184000038586
+  },
+  {
+    "run_id": "11cc7fc6-9620-49c1-b4fe-54e9bf2a6312",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "11cc7fc6-9620-49c1-b4fe-54e9bf2a6312",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "1a8aa81c-52b1-4c63-a76c-9d2db25aada3"
+    },
+    "original_success": true,
+    "latency_ms": 12.707931999955235
+  },
+  {
+    "run_id": "9253679f-8d9a-49a5-a633-f7ddfb64fc85",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "9253679f-8d9a-49a5-a633-f7ddfb64fc85",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "7a7b7cae-ef84-4103-b5bc-f19c815066eb"
+    },
+    "original_success": true,
+    "latency_ms": 13.616995999996107
+  },
+  {
+    "run_id": "d66af954-17a8-461a-8191-a550b3eb26e0",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "d66af954-17a8-461a-8191-a550b3eb26e0",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "b8d7de39-f25c-4516-80d3-9f98ebabc46b"
+    },
+    "original_success": true,
+    "latency_ms": 7.01387600003045
+  },
+  {
+    "run_id": "6c866f46-e890-4b5e-b31b-b047bb153802",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "6c866f46-e890-4b5e-b31b-b047bb153802",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "91b78a71-f7b3-44e4-8243-9ea0add95833"
+    },
+    "original_success": true,
+    "latency_ms": 7.031716999961191
+  },
+  {
+    "run_id": "af995f09-c0bd-4fa7-9142-9b7f1cee8fda",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "af995f09-c0bd-4fa7-9142-9b7f1cee8fda",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "faf31d15-5f3b-4657-b975-cfd3ce2bb00e"
+    },
+    "original_success": true,
+    "latency_ms": 5.286523999984638
+  },
+  {
+    "run_id": "e3d7c7b2-7123-40b9-9354-a57f419b87f0",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "e3d7c7b2-7123-40b9-9354-a57f419b87f0",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "28af4d13-5776-4339-b661-36c3958c72af"
+    },
+    "original_success": true,
+    "latency_ms": 4.889294999998128
+  },
+  {
+    "run_id": "11cc7fc6-9620-49c1-b4fe-54e9bf2a6312",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "11cc7fc6-9620-49c1-b4fe-54e9bf2a6312",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "34129095-18fb-4371-b158-97bc5adebd94"
+    },
+    "original_success": true,
+    "latency_ms": 10.202569000000494
+  },
+  {
+    "run_id": "bea4f08d-73f5-4463-a604-a7e644a50464",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "bea4f08d-73f5-4463-a604-a7e644a50464",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "5c35457e-509a-4441-bb0e-a1cb1f53dfe5"
+    },
+    "original_success": true,
+    "latency_ms": 10.958494000021801
+  },
+  {
+    "run_id": "285dee58-3d45-4201-9cff-3e999886033e",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "285dee58-3d45-4201-9cff-3e999886033e",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "03975832-eb7a-4159-9825-d16f645ec4d2"
+    },
+    "original_success": true,
+    "latency_ms": 14.712951000035446
+  },
+  {
+    "run_id": "9253679f-8d9a-49a5-a633-f7ddfb64fc85",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "9253679f-8d9a-49a5-a633-f7ddfb64fc85",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "5cd9414f-310f-48b6-acfc-40459360bdc1"
+    },
+    "original_success": true,
+    "latency_ms": 13.85711599999695
+  },
+  {
+    "run_id": "6c866f46-e890-4b5e-b31b-b047bb153802",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "6c866f46-e890-4b5e-b31b-b047bb153802",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "86dd15c3-3b22-4136-91f6-e5641f09bb6a"
+    },
+    "original_success": true,
+    "latency_ms": 15.038500999992266
+  },
+  {
+    "run_id": "d66af954-17a8-461a-8191-a550b3eb26e0",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "d66af954-17a8-461a-8191-a550b3eb26e0",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "5efdbaa5-3611-4912-b9e2-fe4968229cbd"
+    },
+    "original_success": true,
+    "latency_ms": 10.649337000018022
+  },
+  {
+    "run_id": "87abe01d-4437-4971-b60c-56cfb8c670eb",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "87abe01d-4437-4971-b60c-56cfb8c670eb",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "80c37c24-58d4-4500-86a6-cff64cde09f3"
+    },
+    "original_success": true,
+    "latency_ms": 9.17940700003328
+  },
+  {
+    "run_id": "1111ee81-5089-447d-bcff-ae7d0b23973e",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "1111ee81-5089-447d-bcff-ae7d0b23973e",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "38f7ead8-449f-4379-9dcf-043b390d8fec"
+    },
+    "original_success": true,
+    "latency_ms": 10.79182800003764
+  },
+  {
+    "run_id": "2be15e5a-49ea-4118-b802-bf674fa4dc27",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "2be15e5a-49ea-4118-b802-bf674fa4dc27",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "9d3942c8-5503-4ae9-a863-18721b0474f0"
+    },
+    "original_success": true,
+    "latency_ms": 12.869010999963848
+  },
+  {
+    "run_id": "acdb6ad7-1a8a-4772-a360-cb6cc80063d2",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "acdb6ad7-1a8a-4772-a360-cb6cc80063d2",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "7862f5d7-05c6-4f5a-806e-f94a7f50fda5"
+    },
+    "original_success": true,
+    "latency_ms": 9.683053999992808
+  },
+  {
+    "run_id": "bb648cfa-463d-4420-a7fe-9d2d1842c138",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "bb648cfa-463d-4420-a7fe-9d2d1842c138",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "d3b04ffc-ffd5-4f18-aae8-7401546df643"
+    },
+    "original_success": true,
+    "latency_ms": 7.713564000027873
+  },
+  {
+    "run_id": "f88f8825-4af5-42b5-935b-f96af0cb712f",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "f88f8825-4af5-42b5-935b-f96af0cb712f",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "a4790cda-1019-4abf-bef5-6b079253c3d6"
+    },
+    "original_success": true,
+    "latency_ms": 8.451324000020577
+  },
+  {
+    "run_id": "f1cdeeba-7560-4e19-9aff-93f74e7f82da",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "f1cdeeba-7560-4e19-9aff-93f74e7f82da",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "51989109-cf3c-4967-bd1c-bd0ae7aecce2"
+    },
+    "original_success": true,
+    "latency_ms": 6.115457000021252
+  },
+  {
+    "run_id": "370c22eb-0b94-4759-b9ef-5e0768ba5d0d",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "370c22eb-0b94-4759-b9ef-5e0768ba5d0d",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "622acadb-3711-463b-a6b6-6269606d457b"
+    },
+    "original_success": true,
+    "latency_ms": 5.418028999997659
+  },
+  {
+    "run_id": "87abe01d-4437-4971-b60c-56cfb8c670eb",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "87abe01d-4437-4971-b60c-56cfb8c670eb",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "71e702e8-4557-46ad-be94-67a702153498"
+    },
+    "original_success": true,
+    "latency_ms": 7.0390650000149435
+  },
+  {
+    "run_id": "1111ee81-5089-447d-bcff-ae7d0b23973e",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "1111ee81-5089-447d-bcff-ae7d0b23973e",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "227c2ea3-087d-410d-ade8-135257bb5adb"
+    },
+    "original_success": true,
+    "latency_ms": 9.691416999999092
+  },
+  {
+    "run_id": "bb648cfa-463d-4420-a7fe-9d2d1842c138",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "bb648cfa-463d-4420-a7fe-9d2d1842c138",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "cb7fe67d-6fdf-4812-820f-1857d72c9f88"
+    },
+    "original_success": true,
+    "latency_ms": 13.45437699995955
+  },
+  {
+    "run_id": "2be15e5a-49ea-4118-b802-bf674fa4dc27",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "2be15e5a-49ea-4118-b802-bf674fa4dc27",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "f0955d99-caf2-4454-bb48-13824d842827"
+    },
+    "original_success": true,
+    "latency_ms": 28.751811000006455
+  },
+  {
+    "run_id": "f88f8825-4af5-42b5-935b-f96af0cb712f",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "f88f8825-4af5-42b5-935b-f96af0cb712f",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "ee65f388-95a4-4b37-885d-95e99e0802c9"
+    },
+    "original_success": true,
+    "latency_ms": 17.68657700000631
+  },
+  {
+    "run_id": "814df28f-cd6f-4cff-9e29-60e731e3e65d",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "814df28f-cd6f-4cff-9e29-60e731e3e65d",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "832e9279-c851-4c5a-8ee3-bcadf4b8d0d6"
+    },
+    "original_success": true,
+    "latency_ms": 10.109798000030423
+  },
+  {
+    "run_id": "370c22eb-0b94-4759-b9ef-5e0768ba5d0d",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "370c22eb-0b94-4759-b9ef-5e0768ba5d0d",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "3096699b-411d-4c63-a961-741564ee9335"
+    },
+    "original_success": true,
+    "latency_ms": 7.527887999970062
+  },
+  {
+    "run_id": "f1cdeeba-7560-4e19-9aff-93f74e7f82da",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "f1cdeeba-7560-4e19-9aff-93f74e7f82da",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "6928cfcf-5ac2-4401-9bb2-f0da7b4a8267"
+    },
+    "original_success": true,
+    "latency_ms": 13.07934099997965
+  },
+  {
+    "run_id": "acdb6ad7-1a8a-4772-a360-cb6cc80063d2",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "acdb6ad7-1a8a-4772-a360-cb6cc80063d2",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "215399fe-ce24-435e-b537-301258e89100"
+    },
+    "original_success": true,
+    "latency_ms": 15.826249999975062
+  },
+  {
+    "run_id": "a555ecbb-a9de-4cb0-a475-d820f3995642",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "a555ecbb-a9de-4cb0-a475-d820f3995642",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "a302695d-15bf-45dd-bd2c-aadda9ef6217"
+    },
+    "original_success": true,
+    "latency_ms": 9.889028999964466
+  },
+  {
+    "run_id": "81e9454c-6857-48c9-b172-d0ae10aaf1ec",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "81e9454c-6857-48c9-b172-d0ae10aaf1ec",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "bfb09710-d07a-431e-85b3-45c6ff2dd5e8"
+    },
+    "original_success": true,
+    "latency_ms": 9.729615000026115
+  },
+  {
+    "run_id": "db499da3-bc7c-4235-8194-2803a8d567cf",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "db499da3-bc7c-4235-8194-2803a8d567cf",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "725b7b6a-9122-4040-9b1a-f0f99744b997"
+    },
+    "original_success": true,
+    "latency_ms": 17.624708999960603
+  },
+  {
+    "run_id": "d850efc9-6ea8-4d9a-b5f5-0a807b67ffb2",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "d850efc9-6ea8-4d9a-b5f5-0a807b67ffb2",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "76798a87-196a-4eae-a2f3-8660e73074a8"
+    },
+    "original_success": true,
+    "latency_ms": 18.47455600000103
+  },
+  {
+    "run_id": "dfecb2cd-3f5c-431e-b34e-190e3896d98e",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "dfecb2cd-3f5c-431e-b34e-190e3896d98e",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "db94ee85-f5ba-45e6-a633-7c169b5bce2e"
+    },
+    "original_success": true,
+    "latency_ms": 7.29519800000844
+  },
+  {
+    "run_id": "c6d1f626-37cf-484e-93ac-c0add5f80e8a",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "c6d1f626-37cf-484e-93ac-c0add5f80e8a",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "206f74b4-40f9-429f-94e6-aec4ab2d442c"
+    },
+    "original_success": true,
+    "latency_ms": 23.312730000043302
+  },
+  {
+    "run_id": "ac9f9016-6207-4847-ad6a-69b6c323265c",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "ac9f9016-6207-4847-ad6a-69b6c323265c",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "2cfe0768-540f-4763-8de4-9c602b9667ad"
+    },
+    "original_success": true,
+    "latency_ms": 8.783628000003318
+  },
+  {
+    "run_id": "a555ecbb-a9de-4cb0-a475-d820f3995642",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "a555ecbb-a9de-4cb0-a475-d820f3995642",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "d30fb4e6-b226-410b-9434-16e2376e96de"
+    },
+    "original_success": true,
+    "latency_ms": 8.102353999959178
+  },
+  {
+    "run_id": "814df28f-cd6f-4cff-9e29-60e731e3e65d",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "814df28f-cd6f-4cff-9e29-60e731e3e65d",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "11ae5f74-26fe-4790-9eeb-8bcd6c1be784"
+    },
+    "original_success": true,
+    "latency_ms": 12.622340999996595
+  },
+  {
+    "run_id": "51f7ff32-e993-4dae-9f26-356d765b37ef",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "51f7ff32-e993-4dae-9f26-356d765b37ef",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "c5762273-04ea-4a49-9fc7-edaead34e9f3"
+    },
+    "original_success": true,
+    "latency_ms": 9.84289699999863
+  },
+  {
+    "run_id": "81e9454c-6857-48c9-b172-d0ae10aaf1ec",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "81e9454c-6857-48c9-b172-d0ae10aaf1ec",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "14ee46be-c762-40e7-85da-7e62814e26a9"
+    },
+    "original_success": true,
+    "latency_ms": 7.659095000008165
+  },
+  {
+    "run_id": "e9a73363-1eec-44c5-8b14-34b9c1040276",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "e9a73363-1eec-44c5-8b14-34b9c1040276",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "15430eb0-9694-456c-96b8-0337a35e01ac"
+    },
+    "original_success": true,
+    "latency_ms": 9.447565999948893
+  },
+  {
+    "run_id": "c6d1f626-37cf-484e-93ac-c0add5f80e8a",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "c6d1f626-37cf-484e-93ac-c0add5f80e8a",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "535315b5-32a3-4177-981d-a83fb85e41a5"
+    },
+    "original_success": true,
+    "latency_ms": 7.005015000004278
+  },
+  {
+    "run_id": "d850efc9-6ea8-4d9a-b5f5-0a807b67ffb2",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "d850efc9-6ea8-4d9a-b5f5-0a807b67ffb2",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "fa4aea98-6702-4ac4-853f-c94f532b6425"
+    },
+    "original_success": true,
+    "latency_ms": 11.1509030000434
+  },
+  {
+    "run_id": "db499da3-bc7c-4235-8194-2803a8d567cf",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "db499da3-bc7c-4235-8194-2803a8d567cf",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "c67bb18d-73f4-42c4-863a-ec543be70a60"
+    },
+    "original_success": true,
+    "latency_ms": 11.059329999966394
+  },
+  {
+    "run_id": "dfecb2cd-3f5c-431e-b34e-190e3896d98e",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "dfecb2cd-3f5c-431e-b34e-190e3896d98e",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "13b336aa-69b1-4f10-8329-086ce66e020e"
+    },
+    "original_success": true,
+    "latency_ms": 11.481093999975656
+  },
+  {
+    "run_id": "4fad1873-c7f2-4a37-aba7-67a3ff158872",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "4fad1873-c7f2-4a37-aba7-67a3ff158872",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "b9805aca-360f-407c-b251-db0c8794164d"
+    },
+    "original_success": true,
+    "latency_ms": 7.606135000003178
+  },
+  {
+    "run_id": "ac9f9016-6207-4847-ad6a-69b6c323265c",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "ac9f9016-6207-4847-ad6a-69b6c323265c",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "44835947-803a-4115-8e8d-db459fe55677"
+    },
+    "original_success": true,
+    "latency_ms": 13.339134000034392
+  },
+  {
+    "run_id": "25d57b34-7c71-4ee5-b531-61d76684e1be",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "25d57b34-7c71-4ee5-b531-61d76684e1be",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "f4a78312-f14b-481c-abad-12468e973b86"
+    },
+    "original_success": true,
+    "latency_ms": 16.074105999962285
+  },
+  {
+    "run_id": "da7d3e6b-1f6b-449a-9a99-a225a2b027e4",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "da7d3e6b-1f6b-449a-9a99-a225a2b027e4",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "ae7ba655-065c-4d5e-9e44-1c813f064298"
+    },
+    "original_success": true,
+    "latency_ms": 8.814852999989853
+  },
+  {
+    "run_id": "e3ef723e-a68e-4ecb-acb7-30f79f5cc98e",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "e3ef723e-a68e-4ecb-acb7-30f79f5cc98e",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "d3ca959e-3928-4878-ada7-63a4c36aed2d"
+    },
+    "original_success": true,
+    "latency_ms": 8.615246000033494
+  },
+  {
+    "run_id": "143a0539-16c5-47d0-b232-5ff8a54e6bcb",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "143a0539-16c5-47d0-b232-5ff8a54e6bcb",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "c7b0ff7d-f46b-4093-bfe6-c60b4a7776ad"
+    },
+    "original_success": true,
+    "latency_ms": 8.769539000013538
+  },
+  {
+    "run_id": "5e96a417-4098-49a1-9fc5-d6f99a0b4dc3",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "5e96a417-4098-49a1-9fc5-d6f99a0b4dc3",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "b0963f63-50f1-438c-80fe-36d41c38f060"
+    },
+    "original_success": true,
+    "latency_ms": 5.200454999965132
+  },
+  {
+    "run_id": "51f7ff32-e993-4dae-9f26-356d765b37ef",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "51f7ff32-e993-4dae-9f26-356d765b37ef",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "3a7b02a4-5634-4021-8116-b2df29fff512"
+    },
+    "original_success": true,
+    "latency_ms": 8.553519000031429
+  },
+  {
+    "run_id": "e9a73363-1eec-44c5-8b14-34b9c1040276",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "e9a73363-1eec-44c5-8b14-34b9c1040276",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "2ddf1453-8539-45bc-83b5-fa289fe5e7b1"
+    },
+    "original_success": true,
+    "latency_ms": 9.34862299999395
+  },
+  {
+    "run_id": "4fad1873-c7f2-4a37-aba7-67a3ff158872",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "4fad1873-c7f2-4a37-aba7-67a3ff158872",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "9e5de839-acef-45c5-be22-687dfe2beef7"
+    },
+    "original_success": true,
+    "latency_ms": 9.961375999978372
+  },
+  {
+    "run_id": "e27a5a20-c82e-4295-bb20-055d7f06903c",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "e27a5a20-c82e-4295-bb20-055d7f06903c",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "b8948bf6-1751-4820-a49e-d788d423f497"
+    },
+    "original_success": true,
+    "latency_ms": 6.480236000015793
+  },
+  {
+    "run_id": "bcf0f7f0-d7e1-4886-a115-f3813b4e711b",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "bcf0f7f0-d7e1-4886-a115-f3813b4e711b",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "0510d68b-b5cd-472d-beca-c136c5ce0eef"
+    },
+    "original_success": true,
+    "latency_ms": 8.232860000020992
+  },
+  {
+    "run_id": "25d57b34-7c71-4ee5-b531-61d76684e1be",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "25d57b34-7c71-4ee5-b531-61d76684e1be",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "5f91583a-5e37-43dd-96db-9fa2b10243eb"
+    },
+    "original_success": true,
+    "latency_ms": 7.162397000001874
+  },
+  {
+    "run_id": "da7d3e6b-1f6b-449a-9a99-a225a2b027e4",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "da7d3e6b-1f6b-449a-9a99-a225a2b027e4",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "63320691-3b0b-4072-ac6f-4e5c56ac7dce"
+    },
+    "original_success": true,
+    "latency_ms": 13.075143999969896
+  },
+  {
+    "run_id": "143a0539-16c5-47d0-b232-5ff8a54e6bcb",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "143a0539-16c5-47d0-b232-5ff8a54e6bcb",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "8120f7b8-04ca-4905-ac58-76489a2934e1"
+    },
+    "original_success": true,
+    "latency_ms": 7.561759999987316
+  },
+  {
+    "run_id": "e3ef723e-a68e-4ecb-acb7-30f79f5cc98e",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "e3ef723e-a68e-4ecb-acb7-30f79f5cc98e",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "7008ed1d-8d74-4629-b000-52a669c3de1b"
+    },
+    "original_success": true,
+    "latency_ms": 10.760469000047124
+  },
+  {
+    "run_id": "5e96a417-4098-49a1-9fc5-d6f99a0b4dc3",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "5e96a417-4098-49a1-9fc5-d6f99a0b4dc3",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "b111001b-4d69-4f98-be3b-1e3eb0f4cad6"
+    },
+    "original_success": true,
+    "latency_ms": 11.568550999982108
+  },
+  {
+    "run_id": "e27a5a20-c82e-4295-bb20-055d7f06903c",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "e27a5a20-c82e-4295-bb20-055d7f06903c",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "54a63d5d-e986-497c-8bb6-1e57a2affbd1"
+    },
+    "original_success": true,
+    "latency_ms": 7.218577000003279
+  },
+  {
+    "run_id": "bcf0f7f0-d7e1-4886-a115-f3813b4e711b",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": null,
+    "request_payload": {
+      "action": "book",
+      "run_id": "bcf0f7f0-d7e1-4886-a115-f3813b4e711b",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "798e0292-dd83-4401-9468-4fa5d764ecfb"
+    },
+    "original_success": true,
+    "latency_ms": 11.195558999986588
+  },
+  {
+    "run_id": "077c489f-5ea8-4948-8aa7-49e6c77c66eb",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "077c489f-5ea8-4948-8aa7-49e6c77c66eb",
+    "request_payload": {
+      "action": "book",
+      "run_id": "077c489f-5ea8-4948-8aa7-49e6c77c66eb",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "954828f0-8a6e-4c2d-95a9-67766174cf97"
+    },
+    "original_success": true,
+    "latency_ms": 28.959699000040473
+  },
+  {
+    "run_id": "0b798ca1-3cb0-4c0e-963a-aeed9fc1a225",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "0b798ca1-3cb0-4c0e-963a-aeed9fc1a225",
+    "request_payload": {
+      "action": "book",
+      "run_id": "0b798ca1-3cb0-4c0e-963a-aeed9fc1a225",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "4ab30e07-9eea-46b9-9d21-85c6327a34cb"
+    },
+    "original_success": true,
+    "latency_ms": 26.99854799999457
+  },
+  {
+    "run_id": "11180a18-4837-481b-a709-2c6973ed8b14",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "11180a18-4837-481b-a709-2c6973ed8b14",
+    "request_payload": {
+      "action": "book",
+      "run_id": "11180a18-4837-481b-a709-2c6973ed8b14",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "a6933970-4d39-4439-8482-a2c660755994"
+    },
+    "original_success": true,
+    "latency_ms": 14.483755000014753
+  },
+  {
+    "run_id": "7cc92087-b72e-4d51-a465-f074abb38bac",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "7cc92087-b72e-4d51-a465-f074abb38bac",
+    "request_payload": {
+      "action": "book",
+      "run_id": "7cc92087-b72e-4d51-a465-f074abb38bac",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "baee30db-2c95-4dfa-8b8d-6568a993dd28"
+    },
+    "original_success": true,
+    "latency_ms": 38.217622999979994
+  },
+  {
+    "run_id": "b2649349-379c-461a-9694-389e85167dc4",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "b2649349-379c-461a-9694-389e85167dc4",
+    "request_payload": {
+      "action": "book",
+      "run_id": "b2649349-379c-461a-9694-389e85167dc4",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "51497edb-0fdd-4e8b-84ab-e88a9dc5be91"
+    },
+    "original_success": true,
+    "latency_ms": 20.03130399998554
+  },
+  {
+    "run_id": "42cc8332-405a-4732-99aa-1404d9f50f00",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "42cc8332-405a-4732-99aa-1404d9f50f00",
+    "request_payload": {
+      "action": "book",
+      "run_id": "42cc8332-405a-4732-99aa-1404d9f50f00",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "1193459c-825f-487c-82c1-c207d1e5578b"
+    },
+    "original_success": true,
+    "latency_ms": 21.042227999998886
+  },
+  {
+    "run_id": "78a163cf-0a8f-44ad-92d3-3f26c2d5ded0",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "78a163cf-0a8f-44ad-92d3-3f26c2d5ded0",
+    "request_payload": {
+      "action": "book",
+      "run_id": "78a163cf-0a8f-44ad-92d3-3f26c2d5ded0",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "185cced1-5a1f-4c05-82ee-b97016e57d88"
+    },
+    "original_success": true,
+    "latency_ms": 23.109743000020444
+  },
+  {
+    "run_id": "50f95b81-9fc3-4cdb-9358-cd8a9867e613",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "50f95b81-9fc3-4cdb-9358-cd8a9867e613",
+    "request_payload": {
+      "action": "book",
+      "run_id": "50f95b81-9fc3-4cdb-9358-cd8a9867e613",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "338b6fa2-feca-4eb7-a877-c6d6a190faf9"
+    },
+    "original_success": true,
+    "latency_ms": 32.19605700002148
+  },
+  {
+    "run_id": "11180a18-4837-481b-a709-2c6973ed8b14",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "11180a18-4837-481b-a709-2c6973ed8b14",
+    "request_payload": {
+      "action": "book",
+      "run_id": "11180a18-4837-481b-a709-2c6973ed8b14",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "a6933970-4d39-4439-8482-a2c660755994"
+    },
+    "original_success": false,
+    "latency_ms": 7.042065999996794
+  },
+  {
+    "run_id": "077c489f-5ea8-4948-8aa7-49e6c77c66eb",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "077c489f-5ea8-4948-8aa7-49e6c77c66eb",
+    "request_payload": {
+      "action": "book",
+      "run_id": "077c489f-5ea8-4948-8aa7-49e6c77c66eb",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "954828f0-8a6e-4c2d-95a9-67766174cf97"
+    },
+    "original_success": false,
+    "latency_ms": 9.078220999981568
+  },
+  {
+    "run_id": "50f95b81-9fc3-4cdb-9358-cd8a9867e613",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "50f95b81-9fc3-4cdb-9358-cd8a9867e613",
+    "request_payload": {
+      "action": "book",
+      "run_id": "50f95b81-9fc3-4cdb-9358-cd8a9867e613",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "338b6fa2-feca-4eb7-a877-c6d6a190faf9"
+    },
+    "original_success": false,
+    "latency_ms": 19.54921299994794
+  },
+  {
+    "run_id": "7cc92087-b72e-4d51-a465-f074abb38bac",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "7cc92087-b72e-4d51-a465-f074abb38bac",
+    "request_payload": {
+      "action": "book",
+      "run_id": "7cc92087-b72e-4d51-a465-f074abb38bac",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "baee30db-2c95-4dfa-8b8d-6568a993dd28"
+    },
+    "original_success": false,
+    "latency_ms": 20.835486999999375
+  },
+  {
+    "run_id": "78a163cf-0a8f-44ad-92d3-3f26c2d5ded0",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "78a163cf-0a8f-44ad-92d3-3f26c2d5ded0",
+    "request_payload": {
+      "action": "book",
+      "run_id": "78a163cf-0a8f-44ad-92d3-3f26c2d5ded0",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "185cced1-5a1f-4c05-82ee-b97016e57d88"
+    },
+    "original_success": false,
+    "latency_ms": 24.500421000027472
+  },
+  {
+    "run_id": "0b798ca1-3cb0-4c0e-963a-aeed9fc1a225",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "0b798ca1-3cb0-4c0e-963a-aeed9fc1a225",
+    "request_payload": {
+      "action": "book",
+      "run_id": "0b798ca1-3cb0-4c0e-963a-aeed9fc1a225",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "4ab30e07-9eea-46b9-9d21-85c6327a34cb"
+    },
+    "original_success": false,
+    "latency_ms": 10.556093999980476
+  },
+  {
+    "run_id": "42cc8332-405a-4732-99aa-1404d9f50f00",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "42cc8332-405a-4732-99aa-1404d9f50f00",
+    "request_payload": {
+      "action": "book",
+      "run_id": "42cc8332-405a-4732-99aa-1404d9f50f00",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "1193459c-825f-487c-82c1-c207d1e5578b"
+    },
+    "original_success": false,
+    "latency_ms": 17.5679409999816
+  },
+  {
+    "run_id": "30f24c48-5eb4-48d5-a8ba-e73b18e4fcbf",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "30f24c48-5eb4-48d5-a8ba-e73b18e4fcbf",
+    "request_payload": {
+      "action": "book",
+      "run_id": "30f24c48-5eb4-48d5-a8ba-e73b18e4fcbf",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "fe0f7194-7ca9-481a-a657-989d63dbacc7"
+    },
+    "original_success": true,
+    "latency_ms": 20.541835000017272
+  },
+  {
+    "run_id": "b2649349-379c-461a-9694-389e85167dc4",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "b2649349-379c-461a-9694-389e85167dc4",
+    "request_payload": {
+      "action": "book",
+      "run_id": "b2649349-379c-461a-9694-389e85167dc4",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "51497edb-0fdd-4e8b-84ab-e88a9dc5be91"
+    },
+    "original_success": false,
+    "latency_ms": 18.435091000014836
+  },
+  {
+    "run_id": "8d12b477-4cce-4c2f-9046-aba35ef4a73e",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "8d12b477-4cce-4c2f-9046-aba35ef4a73e",
+    "request_payload": {
+      "action": "book",
+      "run_id": "8d12b477-4cce-4c2f-9046-aba35ef4a73e",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "4be74ecf-10b8-4580-a3df-5861fd1b5650"
+    },
+    "original_success": true,
+    "latency_ms": 22.21020399997542
+  },
+  {
+    "run_id": "a55897b1-dd55-4bf3-a188-050241a2ee0d",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "a55897b1-dd55-4bf3-a188-050241a2ee0d",
+    "request_payload": {
+      "action": "book",
+      "run_id": "a55897b1-dd55-4bf3-a188-050241a2ee0d",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "7cd900f1-0b12-4e79-8055-decab503ae2c"
+    },
+    "original_success": true,
+    "latency_ms": 31.301595999991605
+  },
+  {
+    "run_id": "66668869-c7c1-4031-8fe2-d0234fdc4e8b",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "66668869-c7c1-4031-8fe2-d0234fdc4e8b",
+    "request_payload": {
+      "action": "book",
+      "run_id": "66668869-c7c1-4031-8fe2-d0234fdc4e8b",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "359e31f1-4dda-42d1-9984-7c913f2afeea"
+    },
+    "original_success": true,
+    "latency_ms": 16.523042999949666
+  },
+  {
+    "run_id": "f1634afc-88c6-441d-9e76-fc4dc3371e80",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "f1634afc-88c6-441d-9e76-fc4dc3371e80",
+    "request_payload": {
+      "action": "book",
+      "run_id": "f1634afc-88c6-441d-9e76-fc4dc3371e80",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "de115c6b-e22e-4d1c-9e09-6ed2f7f7ce6e"
+    },
+    "original_success": true,
+    "latency_ms": 17.392481999991105
+  },
+  {
+    "run_id": "17b0b78c-83b4-4311-aad0-073cc01b4b42",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "17b0b78c-83b4-4311-aad0-073cc01b4b42",
+    "request_payload": {
+      "action": "book",
+      "run_id": "17b0b78c-83b4-4311-aad0-073cc01b4b42",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "20058f72-b828-4200-8d48-a921691a06a5"
+    },
+    "original_success": true,
+    "latency_ms": 23.943938999991587
+  },
+  {
+    "run_id": "4c18db23-0904-46d8-a6f5-da36ba92ca42",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "4c18db23-0904-46d8-a6f5-da36ba92ca42",
+    "request_payload": {
+      "action": "book",
+      "run_id": "4c18db23-0904-46d8-a6f5-da36ba92ca42",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "9475ca8f-d435-47bb-9958-18710f40475d"
+    },
+    "original_success": true,
+    "latency_ms": 14.864515999988726
+  },
+  {
+    "run_id": "f320a97e-cc3f-48b1-9ae4-27bc66454f55",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "f320a97e-cc3f-48b1-9ae4-27bc66454f55",
+    "request_payload": {
+      "action": "book",
+      "run_id": "f320a97e-cc3f-48b1-9ae4-27bc66454f55",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "ed6d7fae-3fed-4e1c-a5f4-f9e2c52bd623"
+    },
+    "original_success": true,
+    "latency_ms": 13.883356999997432
+  },
+  {
+    "run_id": "30f24c48-5eb4-48d5-a8ba-e73b18e4fcbf",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "30f24c48-5eb4-48d5-a8ba-e73b18e4fcbf",
+    "request_payload": {
+      "action": "book",
+      "run_id": "30f24c48-5eb4-48d5-a8ba-e73b18e4fcbf",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "fe0f7194-7ca9-481a-a657-989d63dbacc7"
+    },
+    "original_success": false,
+    "latency_ms": 7.060606000038661
+  },
+  {
+    "run_id": "6c4dd816-3af9-491c-b63e-c9ec1e274700",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "6c4dd816-3af9-491c-b63e-c9ec1e274700",
+    "request_payload": {
+      "action": "book",
+      "run_id": "6c4dd816-3af9-491c-b63e-c9ec1e274700",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "790cba95-9dde-414c-b06d-313679944790"
+    },
+    "original_success": true,
+    "latency_ms": 6.7279919999805315
+  },
+  {
+    "run_id": "8d12b477-4cce-4c2f-9046-aba35ef4a73e",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "8d12b477-4cce-4c2f-9046-aba35ef4a73e",
+    "request_payload": {
+      "action": "book",
+      "run_id": "8d12b477-4cce-4c2f-9046-aba35ef4a73e",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "4be74ecf-10b8-4580-a3df-5861fd1b5650"
+    },
+    "original_success": false,
+    "latency_ms": 13.511063999999351
+  },
+  {
+    "run_id": "66668869-c7c1-4031-8fe2-d0234fdc4e8b",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "66668869-c7c1-4031-8fe2-d0234fdc4e8b",
+    "request_payload": {
+      "action": "book",
+      "run_id": "66668869-c7c1-4031-8fe2-d0234fdc4e8b",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "359e31f1-4dda-42d1-9984-7c913f2afeea"
+    },
+    "original_success": false,
+    "latency_ms": 15.821477000031337
+  },
+  {
+    "run_id": "f1634afc-88c6-441d-9e76-fc4dc3371e80",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "f1634afc-88c6-441d-9e76-fc4dc3371e80",
+    "request_payload": {
+      "action": "book",
+      "run_id": "f1634afc-88c6-441d-9e76-fc4dc3371e80",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "de115c6b-e22e-4d1c-9e09-6ed2f7f7ce6e"
+    },
+    "original_success": false,
+    "latency_ms": 15.565931999958593
+  },
+  {
+    "run_id": "a55897b1-dd55-4bf3-a188-050241a2ee0d",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "a55897b1-dd55-4bf3-a188-050241a2ee0d",
+    "request_payload": {
+      "action": "book",
+      "run_id": "a55897b1-dd55-4bf3-a188-050241a2ee0d",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "7cd900f1-0b12-4e79-8055-decab503ae2c"
+    },
+    "original_success": false,
+    "latency_ms": 19.31537500001923
+  },
+  {
+    "run_id": "17b0b78c-83b4-4311-aad0-073cc01b4b42",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "17b0b78c-83b4-4311-aad0-073cc01b4b42",
+    "request_payload": {
+      "action": "book",
+      "run_id": "17b0b78c-83b4-4311-aad0-073cc01b4b42",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "20058f72-b828-4200-8d48-a921691a06a5"
+    },
+    "original_success": false,
+    "latency_ms": 24.22000299998217
+  },
+  {
+    "run_id": "f320a97e-cc3f-48b1-9ae4-27bc66454f55",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "f320a97e-cc3f-48b1-9ae4-27bc66454f55",
+    "request_payload": {
+      "action": "book",
+      "run_id": "f320a97e-cc3f-48b1-9ae4-27bc66454f55",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "ed6d7fae-3fed-4e1c-a5f4-f9e2c52bd623"
+    },
+    "original_success": false,
+    "latency_ms": 13.693719000002602
+  },
+  {
+    "run_id": "4c18db23-0904-46d8-a6f5-da36ba92ca42",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "4c18db23-0904-46d8-a6f5-da36ba92ca42",
+    "request_payload": {
+      "action": "book",
+      "run_id": "4c18db23-0904-46d8-a6f5-da36ba92ca42",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "9475ca8f-d435-47bb-9958-18710f40475d"
+    },
+    "original_success": false,
+    "latency_ms": 21.40657700005022
+  },
+  {
+    "run_id": "802408a6-27b7-4986-b928-be97b122a7ae",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "802408a6-27b7-4986-b928-be97b122a7ae",
+    "request_payload": {
+      "action": "book",
+      "run_id": "802408a6-27b7-4986-b928-be97b122a7ae",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "b740e2a3-4d05-482f-84f3-0f64532dd02b"
+    },
+    "original_success": true,
+    "latency_ms": 20.016161999990345
+  },
+  {
+    "run_id": "af53daee-e120-44ea-9ea3-388477abd1ad",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "af53daee-e120-44ea-9ea3-388477abd1ad",
+    "request_payload": {
+      "action": "book",
+      "run_id": "af53daee-e120-44ea-9ea3-388477abd1ad",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "ef8b71df-8642-4c9e-9019-c94895d7186f"
+    },
+    "original_success": true,
+    "latency_ms": 18.285599999956048
+  },
+  {
+    "run_id": "900ecdf7-5b09-4914-bf75-8aa02ba2fb3a",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "900ecdf7-5b09-4914-bf75-8aa02ba2fb3a",
+    "request_payload": {
+      "action": "book",
+      "run_id": "900ecdf7-5b09-4914-bf75-8aa02ba2fb3a",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "02b6516c-4fc3-415a-9a55-4c2f9a7550cb"
+    },
+    "original_success": true,
+    "latency_ms": 16.653908999956002
+  },
+  {
+    "run_id": "24a13003-1cc0-48de-bf27-ad844f62cc1a",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "24a13003-1cc0-48de-bf27-ad844f62cc1a",
+    "request_payload": {
+      "action": "book",
+      "run_id": "24a13003-1cc0-48de-bf27-ad844f62cc1a",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "19bba03d-77c1-4b82-a50e-80615ea84f95"
+    },
+    "original_success": true,
+    "latency_ms": 14.297247999991214
+  },
+  {
+    "run_id": "27952cf8-44a2-4cfb-a268-777600733c6c",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "27952cf8-44a2-4cfb-a268-777600733c6c",
+    "request_payload": {
+      "action": "book",
+      "run_id": "27952cf8-44a2-4cfb-a268-777600733c6c",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "48a14349-d0dc-48fb-9114-f49d4c8a20cc"
+    },
+    "original_success": true,
+    "latency_ms": 14.317794000021422
+  },
+  {
+    "run_id": "a4460fed-4af9-45c0-9a02-e95dc5ac8b35",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "a4460fed-4af9-45c0-9a02-e95dc5ac8b35",
+    "request_payload": {
+      "action": "book",
+      "run_id": "a4460fed-4af9-45c0-9a02-e95dc5ac8b35",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "b431553a-6f5f-428a-96e7-da7b7cfc83ad"
+    },
+    "original_success": true,
+    "latency_ms": 12.426796999989165
+  },
+  {
+    "run_id": "fae9d624-9485-4052-b09c-2bdd73255986",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "fae9d624-9485-4052-b09c-2bdd73255986",
+    "request_payload": {
+      "action": "book",
+      "run_id": "fae9d624-9485-4052-b09c-2bdd73255986",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "e38b7809-a3f9-4590-995e-6cd2d633a032"
+    },
+    "original_success": true,
+    "latency_ms": 11.460689999978513
+  },
+  {
+    "run_id": "6c4dd816-3af9-491c-b63e-c9ec1e274700",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "6c4dd816-3af9-491c-b63e-c9ec1e274700",
+    "request_payload": {
+      "action": "book",
+      "run_id": "6c4dd816-3af9-491c-b63e-c9ec1e274700",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "790cba95-9dde-414c-b06d-313679944790"
+    },
+    "original_success": false,
+    "latency_ms": 7.765680000034081
+  },
+  {
+    "run_id": "5658229b-abd8-4bbb-b4b6-4c8f4f229757",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "5658229b-abd8-4bbb-b4b6-4c8f4f229757",
+    "request_payload": {
+      "action": "book",
+      "run_id": "5658229b-abd8-4bbb-b4b6-4c8f4f229757",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "c15b1ab2-9a77-4e53-9581-1f8ddbb5d3fc"
+    },
+    "original_success": true,
+    "latency_ms": 8.684330999983558
+  },
+  {
+    "run_id": "802408a6-27b7-4986-b928-be97b122a7ae",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "802408a6-27b7-4986-b928-be97b122a7ae",
+    "request_payload": {
+      "action": "book",
+      "run_id": "802408a6-27b7-4986-b928-be97b122a7ae",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "b740e2a3-4d05-482f-84f3-0f64532dd02b"
+    },
+    "original_success": false,
+    "latency_ms": 8.073991000003389
+  },
+  {
+    "run_id": "af53daee-e120-44ea-9ea3-388477abd1ad",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "af53daee-e120-44ea-9ea3-388477abd1ad",
+    "request_payload": {
+      "action": "book",
+      "run_id": "af53daee-e120-44ea-9ea3-388477abd1ad",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "ef8b71df-8642-4c9e-9019-c94895d7186f"
+    },
+    "original_success": false,
+    "latency_ms": 8.298158999991756
+  },
+  {
+    "run_id": "900ecdf7-5b09-4914-bf75-8aa02ba2fb3a",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "900ecdf7-5b09-4914-bf75-8aa02ba2fb3a",
+    "request_payload": {
+      "action": "book",
+      "run_id": "900ecdf7-5b09-4914-bf75-8aa02ba2fb3a",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "02b6516c-4fc3-415a-9a55-4c2f9a7550cb"
+    },
+    "original_success": false,
+    "latency_ms": 14.450805000024047
+  },
+  {
+    "run_id": "a4460fed-4af9-45c0-9a02-e95dc5ac8b35",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "a4460fed-4af9-45c0-9a02-e95dc5ac8b35",
+    "request_payload": {
+      "action": "book",
+      "run_id": "a4460fed-4af9-45c0-9a02-e95dc5ac8b35",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "b431553a-6f5f-428a-96e7-da7b7cfc83ad"
+    },
+    "original_success": false,
+    "latency_ms": 12.220697000032033
+  },
+  {
+    "run_id": "27952cf8-44a2-4cfb-a268-777600733c6c",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "27952cf8-44a2-4cfb-a268-777600733c6c",
+    "request_payload": {
+      "action": "book",
+      "run_id": "27952cf8-44a2-4cfb-a268-777600733c6c",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "48a14349-d0dc-48fb-9114-f49d4c8a20cc"
+    },
+    "original_success": false,
+    "latency_ms": 8.818615999985013
+  },
+  {
+    "run_id": "24a13003-1cc0-48de-bf27-ad844f62cc1a",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "24a13003-1cc0-48de-bf27-ad844f62cc1a",
+    "request_payload": {
+      "action": "book",
+      "run_id": "24a13003-1cc0-48de-bf27-ad844f62cc1a",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "19bba03d-77c1-4b82-a50e-80615ea84f95"
+    },
+    "original_success": false,
+    "latency_ms": 14.867399999957343
+  },
+  {
+    "run_id": "34f0473e-dc44-4be4-906d-3e66168e83b7",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "34f0473e-dc44-4be4-906d-3e66168e83b7",
+    "request_payload": {
+      "action": "book",
+      "run_id": "34f0473e-dc44-4be4-906d-3e66168e83b7",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "e7932bd8-6048-48d5-857d-f4c865f6219c"
+    },
+    "original_success": true,
+    "latency_ms": 18.49165100003347
+  },
+  {
+    "run_id": "fae9d624-9485-4052-b09c-2bdd73255986",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "fae9d624-9485-4052-b09c-2bdd73255986",
+    "request_payload": {
+      "action": "book",
+      "run_id": "fae9d624-9485-4052-b09c-2bdd73255986",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "e38b7809-a3f9-4590-995e-6cd2d633a032"
+    },
+    "original_success": false,
+    "latency_ms": 11.92587499997444
+  },
+  {
+    "run_id": "59aec41a-877f-4f32-8d8a-9b95ddffca4c",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "59aec41a-877f-4f32-8d8a-9b95ddffca4c",
+    "request_payload": {
+      "action": "book",
+      "run_id": "59aec41a-877f-4f32-8d8a-9b95ddffca4c",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "f48f3bfd-caf6-4c6a-a75f-46f6ce938c28"
+    },
+    "original_success": true,
+    "latency_ms": 17.031154000051174
+  },
+  {
+    "run_id": "a3cdc637-36c1-4d57-91f3-218aed39567c",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "a3cdc637-36c1-4d57-91f3-218aed39567c",
+    "request_payload": {
+      "action": "book",
+      "run_id": "a3cdc637-36c1-4d57-91f3-218aed39567c",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "971f1ea3-66f4-4d98-b897-c28db1330d51"
+    },
+    "original_success": true,
+    "latency_ms": 13.579372000037893
+  },
+  {
+    "run_id": "e71e85a3-9712-4f47-af2b-6b56a4515f38",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "e71e85a3-9712-4f47-af2b-6b56a4515f38",
+    "request_payload": {
+      "action": "book",
+      "run_id": "e71e85a3-9712-4f47-af2b-6b56a4515f38",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "8384adfe-b067-4189-92d7-d34c7b50fa78"
+    },
+    "original_success": true,
+    "latency_ms": 12.696650999998838
+  },
+  {
+    "run_id": "fffc1151-d104-43a3-8a7b-6863572862dc",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "fffc1151-d104-43a3-8a7b-6863572862dc",
+    "request_payload": {
+      "action": "book",
+      "run_id": "fffc1151-d104-43a3-8a7b-6863572862dc",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "8633b75b-ef19-44f9-ae2b-08f91cf36bb3"
+    },
+    "original_success": true,
+    "latency_ms": 17.288810000025023
+  },
+  {
+    "run_id": "a3c92c75-d068-4bc7-9267-2a471e357cca",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "a3c92c75-d068-4bc7-9267-2a471e357cca",
+    "request_payload": {
+      "action": "book",
+      "run_id": "a3c92c75-d068-4bc7-9267-2a471e357cca",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "2d6b7fa4-de5f-4afe-b848-65ec1e5894ac"
+    },
+    "original_success": true,
+    "latency_ms": 11.893443000019488
+  },
+  {
+    "run_id": "b96c9eef-0599-45e8-9fa4-47539282f22d",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "b96c9eef-0599-45e8-9fa4-47539282f22d",
+    "request_payload": {
+      "action": "book",
+      "run_id": "b96c9eef-0599-45e8-9fa4-47539282f22d",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "fb940c06-ebdf-4551-a0d3-8355d8b5ec93"
+    },
+    "original_success": true,
+    "latency_ms": 11.138126999981068
+  },
+  {
+    "run_id": "5658229b-abd8-4bbb-b4b6-4c8f4f229757",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "5658229b-abd8-4bbb-b4b6-4c8f4f229757",
+    "request_payload": {
+      "action": "book",
+      "run_id": "5658229b-abd8-4bbb-b4b6-4c8f4f229757",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "c15b1ab2-9a77-4e53-9581-1f8ddbb5d3fc"
+    },
+    "original_success": false,
+    "latency_ms": 10.259577999988778
+  },
+  {
+    "run_id": "65e1dba8-977c-4c28-87dd-2eaff7937c42",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "65e1dba8-977c-4c28-87dd-2eaff7937c42",
+    "request_payload": {
+      "action": "book",
+      "run_id": "65e1dba8-977c-4c28-87dd-2eaff7937c42",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "14f8975e-bf2f-40d2-8f8d-0af4ce16afd9"
+    },
+    "original_success": true,
+    "latency_ms": 8.244267999998556
+  },
+  {
+    "run_id": "34f0473e-dc44-4be4-906d-3e66168e83b7",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "34f0473e-dc44-4be4-906d-3e66168e83b7",
+    "request_payload": {
+      "action": "book",
+      "run_id": "34f0473e-dc44-4be4-906d-3e66168e83b7",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "e7932bd8-6048-48d5-857d-f4c865f6219c"
+    },
+    "original_success": false,
+    "latency_ms": 7.75368699999035
+  },
+  {
+    "run_id": "59aec41a-877f-4f32-8d8a-9b95ddffca4c",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "59aec41a-877f-4f32-8d8a-9b95ddffca4c",
+    "request_payload": {
+      "action": "book",
+      "run_id": "59aec41a-877f-4f32-8d8a-9b95ddffca4c",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "f48f3bfd-caf6-4c6a-a75f-46f6ce938c28"
+    },
+    "original_success": false,
+    "latency_ms": 12.826013999983843
+  },
+  {
+    "run_id": "4c7fad28-bd73-418f-b93a-56ae4a2b5269",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "4c7fad28-bd73-418f-b93a-56ae4a2b5269",
+    "request_payload": {
+      "action": "book",
+      "run_id": "4c7fad28-bd73-418f-b93a-56ae4a2b5269",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "868f6002-6ffa-4d6b-a331-b9bc39db97a3"
+    },
+    "original_success": true,
+    "latency_ms": 9.631272999968132
+  },
+  {
+    "run_id": "a3cdc637-36c1-4d57-91f3-218aed39567c",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "a3cdc637-36c1-4d57-91f3-218aed39567c",
+    "request_payload": {
+      "action": "book",
+      "run_id": "a3cdc637-36c1-4d57-91f3-218aed39567c",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "971f1ea3-66f4-4d98-b897-c28db1330d51"
+    },
+    "original_success": false,
+    "latency_ms": 18.06811699998434
+  },
+  {
+    "run_id": "b96c9eef-0599-45e8-9fa4-47539282f22d",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "b96c9eef-0599-45e8-9fa4-47539282f22d",
+    "request_payload": {
+      "action": "book",
+      "run_id": "b96c9eef-0599-45e8-9fa4-47539282f22d",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "fb940c06-ebdf-4551-a0d3-8355d8b5ec93"
+    },
+    "original_success": false,
+    "latency_ms": 13.445506999971713
+  },
+  {
+    "run_id": "fffc1151-d104-43a3-8a7b-6863572862dc",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "fffc1151-d104-43a3-8a7b-6863572862dc",
+    "request_payload": {
+      "action": "book",
+      "run_id": "fffc1151-d104-43a3-8a7b-6863572862dc",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "8633b75b-ef19-44f9-ae2b-08f91cf36bb3"
+    },
+    "original_success": false,
+    "latency_ms": 23.374850000038805
+  },
+  {
+    "run_id": "a3c92c75-d068-4bc7-9267-2a471e357cca",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "a3c92c75-d068-4bc7-9267-2a471e357cca",
+    "request_payload": {
+      "action": "book",
+      "run_id": "a3c92c75-d068-4bc7-9267-2a471e357cca",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "2d6b7fa4-de5f-4afe-b848-65ec1e5894ac"
+    },
+    "original_success": false,
+    "latency_ms": 17.110446000003776
+  },
+  {
+    "run_id": "e71e85a3-9712-4f47-af2b-6b56a4515f38",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "e71e85a3-9712-4f47-af2b-6b56a4515f38",
+    "request_payload": {
+      "action": "book",
+      "run_id": "e71e85a3-9712-4f47-af2b-6b56a4515f38",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "8384adfe-b067-4189-92d7-d34c7b50fa78"
+    },
+    "original_success": false,
+    "latency_ms": 16.854281999997056
+  },
+  {
+    "run_id": "03018099-3884-47ff-add2-3fd8c0cd89c9",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "03018099-3884-47ff-add2-3fd8c0cd89c9",
+    "request_payload": {
+      "action": "book",
+      "run_id": "03018099-3884-47ff-add2-3fd8c0cd89c9",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "16408703-81d3-4b80-975d-eabd9a16ff78"
+    },
+    "original_success": true,
+    "latency_ms": 16.818164000028446
+  },
+  {
+    "run_id": "27d0386a-fd03-4f35-9c28-3575ddd1a154",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "27d0386a-fd03-4f35-9c28-3575ddd1a154",
+    "request_payload": {
+      "action": "book",
+      "run_id": "27d0386a-fd03-4f35-9c28-3575ddd1a154",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "96011894-c778-479b-a56f-196984255553"
+    },
+    "original_success": true,
+    "latency_ms": 14.476505000004636
+  },
+  {
+    "run_id": "9d6baae3-27c8-4792-963b-5948c45239b3",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "9d6baae3-27c8-4792-963b-5948c45239b3",
+    "request_payload": {
+      "action": "book",
+      "run_id": "9d6baae3-27c8-4792-963b-5948c45239b3",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "1bb177a3-c367-4095-bc34-ac839f13b631"
+    },
+    "original_success": true,
+    "latency_ms": 15.187847999982296
+  },
+  {
+    "run_id": "d79d0892-a605-4e86-ab5f-f8e5c15b2ab3",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "d79d0892-a605-4e86-ab5f-f8e5c15b2ab3",
+    "request_payload": {
+      "action": "book",
+      "run_id": "d79d0892-a605-4e86-ab5f-f8e5c15b2ab3",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "e1f93656-43d5-4851-92e5-662eaef59ddd"
+    },
+    "original_success": true,
+    "latency_ms": 16.74489000004087
+  },
+  {
+    "run_id": "b17020c7-9689-46f7-a082-0ddc0c4015b9",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "b17020c7-9689-46f7-a082-0ddc0c4015b9",
+    "request_payload": {
+      "action": "book",
+      "run_id": "b17020c7-9689-46f7-a082-0ddc0c4015b9",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "509e7dfd-5bf3-47ee-8103-6ba0ae93ebc0"
+    },
+    "original_success": true,
+    "latency_ms": 19.903050000039002
+  },
+  {
+    "run_id": "e27a1727-dd8d-4b98-8cd9-594120e7675c",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "e27a1727-dd8d-4b98-8cd9-594120e7675c",
+    "request_payload": {
+      "action": "book",
+      "run_id": "e27a1727-dd8d-4b98-8cd9-594120e7675c",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "1ea903f2-d761-43eb-96ba-6b24cad87157"
+    },
+    "original_success": true,
+    "latency_ms": 16.01623900000959
+  },
+  {
+    "run_id": "65e1dba8-977c-4c28-87dd-2eaff7937c42",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "65e1dba8-977c-4c28-87dd-2eaff7937c42",
+    "request_payload": {
+      "action": "book",
+      "run_id": "65e1dba8-977c-4c28-87dd-2eaff7937c42",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "14f8975e-bf2f-40d2-8f8d-0af4ce16afd9"
+    },
+    "original_success": false,
+    "latency_ms": 11.58999000000449
+  },
+  {
+    "run_id": "722c6413-b5ac-4bc4-bc81-d74bf6233763",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "722c6413-b5ac-4bc4-bc81-d74bf6233763",
+    "request_payload": {
+      "action": "book",
+      "run_id": "722c6413-b5ac-4bc4-bc81-d74bf6233763",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "247856f0-ee65-4af6-8e98-63649058030e"
+    },
+    "original_success": true,
+    "latency_ms": 8.59442000000854
+  },
+  {
+    "run_id": "4c7fad28-bd73-418f-b93a-56ae4a2b5269",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "4c7fad28-bd73-418f-b93a-56ae4a2b5269",
+    "request_payload": {
+      "action": "book",
+      "run_id": "4c7fad28-bd73-418f-b93a-56ae4a2b5269",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "868f6002-6ffa-4d6b-a331-b9bc39db97a3"
+    },
+    "original_success": false,
+    "latency_ms": 7.032484000035311
+  },
+  {
+    "run_id": "347262fc-5fbb-480e-8e95-cf3777af295b",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "347262fc-5fbb-480e-8e95-cf3777af295b",
+    "request_payload": {
+      "action": "book",
+      "run_id": "347262fc-5fbb-480e-8e95-cf3777af295b",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "03dec02d-72a7-4863-8945-6690ffc2c063"
+    },
+    "original_success": true,
+    "latency_ms": 11.462631999961559
+  },
+  {
+    "run_id": "03018099-3884-47ff-add2-3fd8c0cd89c9",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "03018099-3884-47ff-add2-3fd8c0cd89c9",
+    "request_payload": {
+      "action": "book",
+      "run_id": "03018099-3884-47ff-add2-3fd8c0cd89c9",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "16408703-81d3-4b80-975d-eabd9a16ff78"
+    },
+    "original_success": false,
+    "latency_ms": 8.221868000021004
+  },
+  {
+    "run_id": "27d0386a-fd03-4f35-9c28-3575ddd1a154",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "27d0386a-fd03-4f35-9c28-3575ddd1a154",
+    "request_payload": {
+      "action": "book",
+      "run_id": "27d0386a-fd03-4f35-9c28-3575ddd1a154",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "96011894-c778-479b-a56f-196984255553"
+    },
+    "original_success": false,
+    "latency_ms": 8.04976999995688
+  },
+  {
+    "run_id": "2ba91462-85ea-4eb2-884c-29cf8e731406",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "2ba91462-85ea-4eb2-884c-29cf8e731406",
+    "request_payload": {
+      "action": "book",
+      "run_id": "2ba91462-85ea-4eb2-884c-29cf8e731406",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "8a93aa1a-6afc-438a-995a-359bfc82f6d0"
+    },
+    "original_success": true,
+    "latency_ms": 44.27057200001627
+  },
+  {
+    "run_id": "e27a1727-dd8d-4b98-8cd9-594120e7675c",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "e27a1727-dd8d-4b98-8cd9-594120e7675c",
+    "request_payload": {
+      "action": "book",
+      "run_id": "e27a1727-dd8d-4b98-8cd9-594120e7675c",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "1ea903f2-d761-43eb-96ba-6b24cad87157"
+    },
+    "original_success": false,
+    "latency_ms": 10.902060000034908
+  },
+  {
+    "run_id": "d79d0892-a605-4e86-ab5f-f8e5c15b2ab3",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "d79d0892-a605-4e86-ab5f-f8e5c15b2ab3",
+    "request_payload": {
+      "action": "book",
+      "run_id": "d79d0892-a605-4e86-ab5f-f8e5c15b2ab3",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "e1f93656-43d5-4851-92e5-662eaef59ddd"
+    },
+    "original_success": false,
+    "latency_ms": 11.837171999957263
+  },
+  {
+    "run_id": "9d6baae3-27c8-4792-963b-5948c45239b3",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "9d6baae3-27c8-4792-963b-5948c45239b3",
+    "request_payload": {
+      "action": "book",
+      "run_id": "9d6baae3-27c8-4792-963b-5948c45239b3",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "1bb177a3-c367-4095-bc34-ac839f13b631"
+    },
+    "original_success": false,
+    "latency_ms": 14.459182999985387
+  },
+  {
+    "run_id": "b17020c7-9689-46f7-a082-0ddc0c4015b9",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "b17020c7-9689-46f7-a082-0ddc0c4015b9",
+    "request_payload": {
+      "action": "book",
+      "run_id": "b17020c7-9689-46f7-a082-0ddc0c4015b9",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "509e7dfd-5bf3-47ee-8103-6ba0ae93ebc0"
+    },
+    "original_success": false,
+    "latency_ms": 18.428033000020605
+  },
+  {
+    "run_id": "90f57e7d-09eb-4a1c-b236-b5d718e25ad6",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "90f57e7d-09eb-4a1c-b236-b5d718e25ad6",
+    "request_payload": {
+      "action": "book",
+      "run_id": "90f57e7d-09eb-4a1c-b236-b5d718e25ad6",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "976a21a4-0179-49d3-b7a3-2bdead3fdfaa"
+    },
+    "original_success": true,
+    "latency_ms": 14.102319000016905
+  },
+  {
+    "run_id": "2f125eba-da6c-4930-a5e3-06f446a7a42b",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "2f125eba-da6c-4930-a5e3-06f446a7a42b",
+    "request_payload": {
+      "action": "book",
+      "run_id": "2f125eba-da6c-4930-a5e3-06f446a7a42b",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "70f97321-6310-43a7-8a42-de2c14e087cc"
+    },
+    "original_success": true,
+    "latency_ms": 13.956263000011404
+  },
+  {
+    "run_id": "4b8820f5-d9a2-4718-be4d-252d19ed583f",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "4b8820f5-d9a2-4718-be4d-252d19ed583f",
+    "request_payload": {
+      "action": "book",
+      "run_id": "4b8820f5-d9a2-4718-be4d-252d19ed583f",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "4da9839e-8f44-434c-96d2-ae6b830b0b2c"
+    },
+    "original_success": true,
+    "latency_ms": 11.741529000005357
+  },
+  {
+    "run_id": "790a0615-de1b-4a4f-a331-1270b147dfcd",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "790a0615-de1b-4a4f-a331-1270b147dfcd",
+    "request_payload": {
+      "action": "book",
+      "run_id": "790a0615-de1b-4a4f-a331-1270b147dfcd",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "71c70d4c-06e1-4ab5-b708-623e3a98d3a9"
+    },
+    "original_success": true,
+    "latency_ms": 12.505244999999832
+  },
+  {
+    "run_id": "c3088d06-ef91-47bd-b7e6-819cc569f4f9",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "c3088d06-ef91-47bd-b7e6-819cc569f4f9",
+    "request_payload": {
+      "action": "book",
+      "run_id": "c3088d06-ef91-47bd-b7e6-819cc569f4f9",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "f8aa92dd-243d-423e-8821-a81b826a87e8"
+    },
+    "original_success": true,
+    "latency_ms": 13.580659000012929
+  },
+  {
+    "run_id": "722c6413-b5ac-4bc4-bc81-d74bf6233763",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "722c6413-b5ac-4bc4-bc81-d74bf6233763",
+    "request_payload": {
+      "action": "book",
+      "run_id": "722c6413-b5ac-4bc4-bc81-d74bf6233763",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "247856f0-ee65-4af6-8e98-63649058030e"
+    },
+    "original_success": false,
+    "latency_ms": 7.110986999975921
+  },
+  {
+    "run_id": "130aef04-fea6-4233-bac7-ea8b57d05b5f",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "130aef04-fea6-4233-bac7-ea8b57d05b5f",
+    "request_payload": {
+      "action": "book",
+      "run_id": "130aef04-fea6-4233-bac7-ea8b57d05b5f",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "beea4296-5fd6-4bb0-a929-e092ea6dde2a"
+    },
+    "original_success": true,
+    "latency_ms": 10.083989999998266
+  },
+  {
+    "run_id": "347262fc-5fbb-480e-8e95-cf3777af295b",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "347262fc-5fbb-480e-8e95-cf3777af295b",
+    "request_payload": {
+      "action": "book",
+      "run_id": "347262fc-5fbb-480e-8e95-cf3777af295b",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "03dec02d-72a7-4863-8945-6690ffc2c063"
+    },
+    "original_success": false,
+    "latency_ms": 10.975799000050301
+  },
+  {
+    "run_id": "c05ed0d6-6984-480f-ab0a-4ec5682d790a",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 1,
+    "idempotency_key": "c05ed0d6-6984-480f-ab0a-4ec5682d790a",
+    "request_payload": {
+      "action": "book",
+      "run_id": "c05ed0d6-6984-480f-ab0a-4ec5682d790a",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 201,
+    "response_payload": {
+      "booking_id": "376c22b2-02cf-44f0-8158-7c3812f2e83b"
+    },
+    "original_success": true,
+    "latency_ms": 12.939949000042361
+  },
+  {
+    "run_id": "2ba91462-85ea-4eb2-884c-29cf8e731406",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "2ba91462-85ea-4eb2-884c-29cf8e731406",
+    "request_payload": {
+      "action": "book",
+      "run_id": "2ba91462-85ea-4eb2-884c-29cf8e731406",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "8a93aa1a-6afc-438a-995a-359bfc82f6d0"
+    },
+    "original_success": false,
+    "latency_ms": 9.387333000006493
+  },
+  {
+    "run_id": "90f57e7d-09eb-4a1c-b236-b5d718e25ad6",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "90f57e7d-09eb-4a1c-b236-b5d718e25ad6",
+    "request_payload": {
+      "action": "book",
+      "run_id": "90f57e7d-09eb-4a1c-b236-b5d718e25ad6",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "976a21a4-0179-49d3-b7a3-2bdead3fdfaa"
+    },
+    "original_success": false,
+    "latency_ms": 8.474470000010115
+  },
+  {
+    "run_id": "790a0615-de1b-4a4f-a331-1270b147dfcd",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "790a0615-de1b-4a4f-a331-1270b147dfcd",
+    "request_payload": {
+      "action": "book",
+      "run_id": "790a0615-de1b-4a4f-a331-1270b147dfcd",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "71c70d4c-06e1-4ab5-b708-623e3a98d3a9"
+    },
+    "original_success": false,
+    "latency_ms": 12.126871000020856
+  },
+  {
+    "run_id": "c3088d06-ef91-47bd-b7e6-819cc569f4f9",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "c3088d06-ef91-47bd-b7e6-819cc569f4f9",
+    "request_payload": {
+      "action": "book",
+      "run_id": "c3088d06-ef91-47bd-b7e6-819cc569f4f9",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "f8aa92dd-243d-423e-8821-a81b826a87e8"
+    },
+    "original_success": false,
+    "latency_ms": 17.15841600002932
+  },
+  {
+    "run_id": "2f125eba-da6c-4930-a5e3-06f446a7a42b",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "2f125eba-da6c-4930-a5e3-06f446a7a42b",
+    "request_payload": {
+      "action": "book",
+      "run_id": "2f125eba-da6c-4930-a5e3-06f446a7a42b",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "70f97321-6310-43a7-8a42-de2c14e087cc"
+    },
+    "original_success": false,
+    "latency_ms": 19.88565900001049
+  },
+  {
+    "run_id": "4b8820f5-d9a2-4718-be4d-252d19ed583f",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "4b8820f5-d9a2-4718-be4d-252d19ed583f",
+    "request_payload": {
+      "action": "book",
+      "run_id": "4b8820f5-d9a2-4718-be4d-252d19ed583f",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "4da9839e-8f44-434c-96d2-ae6b830b0b2c"
+    },
+    "original_success": false,
+    "latency_ms": 13.012477000017952
+  },
+  {
+    "run_id": "130aef04-fea6-4233-bac7-ea8b57d05b5f",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "130aef04-fea6-4233-bac7-ea8b57d05b5f",
+    "request_payload": {
+      "action": "book",
+      "run_id": "130aef04-fea6-4233-bac7-ea8b57d05b5f",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "beea4296-5fd6-4bb0-a929-e092ea6dde2a"
+    },
+    "original_success": false,
+    "latency_ms": 7.7153949999910765
+  },
+  {
+    "run_id": "c05ed0d6-6984-480f-ab0a-4ec5682d790a",
+    "case_id": "retry-batch-fixture",
+    "attempt_no": 2,
+    "idempotency_key": "c05ed0d6-6984-480f-ab0a-4ec5682d790a",
+    "request_payload": {
+      "action": "book",
+      "run_id": "c05ed0d6-6984-480f-ab0a-4ec5682d790a",
+      "target": null,
+      "case_id": "retry-batch-fixture",
+      "slot_iso": "2026-12-13T11:30:00+00:00",
+      "phone_e164": "+919000000001"
+    },
+    "http_status": 200,
+    "response_payload": {
+      "booking_id": "376c22b2-02cf-44f0-8158-7c3812f2e83b"
+    },
+    "original_success": false,
+    "latency_ms": 7.90853099999822
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "But my appointment for Monday at 10.30 AM.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.82,
+      "text": " But my appointment for Monday at 10.30 AM.",
+      "avg_logprob": -0.5517067355769021
+    }
+  ],
+  "asr_ms": 1071.5684619999593,
+  "llm_ms": 1774.4114129999389,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 172.36932599996635,
+  "reply_audio": "artifacts/6d0684c6-d908-4990-9315-8c1b36e21857/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

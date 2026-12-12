@@ -1,0 +1,24 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "Put meeting with Powell for tomorrow 10 a.m.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 4.12,
+      "text": " Put meeting with Powell for tomorrow 10 a.m.",
+      "avg_logprob": -0.370844304561615
+    }
+  ],
+  "llm_tool_name": "book",
+  "llm_tool_args": {
+    "phone_e164": "+919999999999",
+    "slot_iso": "Europe/Calcutta/2026-12-12T10:00:00+05:30"
+  },
+  "guard_decision": "no explicit instruction to create a booking",
+  "db_booking": null,
+  "final_reply_text": "I could not confirm that appointment. Please check the booking details.",
+  "tts_ms": 121.65020499998036,
+  "reply_audio": "artifacts/096ff756-ca8e-4cc8-ad68-ebcc032761e0/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

@@ -1,0 +1,37 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "二…想法.. Bachelor, Nested and Multi level Ifoocardment Case ..Kokanto Toriel mein app ka suagat hai istu Toriel mein ham nem neke baare mesee kengi.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 1.1,
+      "text": "二…想法..",
+      "avg_logprob": -3.2262820463914137
+    },
+    {
+      "start": 1.1,
+      "end": 3.5,
+      "text": " Bachelor, Nested and Multi level",
+      "avg_logprob": -3.2262820463914137
+    },
+    {
+      "start": 3.5,
+      "end": 4.74,
+      "text": " Ifoocardment Case",
+      "avg_logprob": -3.2262820463914137
+    },
+    {
+      "start": 4.74,
+      "end": 9.42,
+      "text": " ..Kokanto Toriel mein app ka suagat hai istu Toriel mein ham nem neke baare mesee kengi.",
+      "avg_logprob": -1.1203104047214283
+    }
+  ],
+  "asr_ms": 21509.97879199997,
+  "llm_ms": 9633.784629999922,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 1559.3887699999414,
+  "reply_audio": "artifacts/06ad5ab1-547b-46a9-8ecf-3525735abecd/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

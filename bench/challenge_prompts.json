@@ -1,0 +1,14 @@
+[
+  {"id":"01","text":"Could you book me an appointment for Wednesday at ten thirty in the morning?","action":"book","slot":"2026-12-16T10:30:00+05:30"},
+  {"id":"02","text":"Make an appointment for the day after tomorrow at two P M.","action":"book","slot":"2026-12-14T14:00:00+05:30"},
+  {"id":"03","text":"Please book a slot on Friday for half past four.","action":"book","slot":"2026-12-18T16:30:00+05:30"},
+  {"id":"04","text":"Book my appointment for Tuesday at four P M. Actually, make it Wednesday at eleven A M.","action":"book","slot":"2026-12-16T11:00:00+05:30"},
+  {"id":"05","text":"Move my appointment to Thursday at three thirty P M.","action":"reschedule","slot":"2026-12-17T15:30:00+05:30","selected":true},
+  {"id":"06","text":"Please reschedule my appointment to tomorrow at noon.","action":"reschedule","slot":"2026-12-13T12:00:00+05:30","selected":true},
+  {"id":"07","text":"Keep the current appointment. Book another appointment for Sunday at nine A M.","action":"book","slot":"2026-12-13T09:00:00+05:30"},
+  {"id":"08","text":"Do not book the appointment on Monday at eleven A M.","action":"clarify"},
+  {"id":"09","text":"Is my appointment still on Wednesday at three P M?","action":"clarify"},
+  {"id":"10","text":"Book an appointment on Tuesday or Wednesday at ten A M.","action":"clarify"},
+  {"id":"11","text":"Book an appointment tomorrow at either eleven A M or two P M.","action":"clarify"},
+  {"id":"12","text":"Can you reschedule my appointment tomorrow morning?","action":"clarify"}
+]

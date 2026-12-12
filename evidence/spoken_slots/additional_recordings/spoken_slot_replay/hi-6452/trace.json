@@ -1,0 +1,23 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "अन्लाई त्रेन बुक्किं के इस पोखन तोट्रिल में आपका सवगत है इस तोट्रिल में हम सीखेंगे, कि अईर सीटीषी पर एक तिकट कैसे चुने",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 3.78,
+      "text": " अन्लाई त्रेन बुक्किं के इस पोखन तोट्रिल में आपका सवगत है",
+      "avg_logprob": -0.45022849149482197
+    },
+    {
+      "start": 3.78,
+      "end": 8.58,
+      "text": " इस तोट्रिल में हम सीखेंगे, कि अईर सीटीषी पर एक तिकट कैसे चुने",
+      "avg_logprob": -0.45022849149482197
+    }
+  ],
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 320.7465779999552,
+  "reply_audio": "artifacts/17246fce-98d8-4977-be26-336e1165c4c1/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

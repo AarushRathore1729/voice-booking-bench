@@ -1,0 +1,50 @@
+{
+  "http_attempts": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "response": {
+        "booking_id": "67e1768e-aade-4d19-8ab2-32c20a6f3689"
+      },
+      "ms": 24.123177000092255,
+      "request": {
+        "phone_e164": "+919000000009",
+        "slot_iso": "2026-12-18T18:00:00+05:30",
+        "run_id": "0b0519e2-a6ed-4bd0-9f38-4abcc8548331",
+        "case_id": "synth-6"
+      }
+    }
+  ],
+  "asr_transcript": "Please reschedule my appointment for Friday at 6 p.m.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": " Please reschedule my appointment for Friday at 6 p.m.",
+      "avg_logprob": -0.2883809033562155
+    }
+  ],
+  "asr_ms": 2921.974073000001,
+  "llm_ms": 3590.456527000015,
+  "llm_tool_name": "reschedule",
+  "llm_tool_args": {
+    "phone_e164": "+919000000009",
+    "slot_iso": "Europe/Calcutta/2026-12-12T18:00:00+05:30"
+  },
+  "guard_decision": "validated against caller evidence",
+  "db_booking": {
+    "booking_id": "67e1768e-aade-4d19-8ab2-32c20a6f3689",
+    "run_id": "0b0519e2-a6ed-4bd0-9f38-4abcc8548331",
+    "case_id": "synth-6",
+    "phone_e164": "+919000000009",
+    "slot_iso": "2026-12-18T18:00:00+05:30",
+    "last_action": "reschedule",
+    "idempotency_key": null,
+    "created_at": "2026-12-12T01:58:20.578873+05:30"
+  },
+  "final_reply_text": "Your appointment is rescheduled for 18 December 2026 at 06:00 PM India time.",
+  "tts_ms": 230.29318699991563,
+  "reply_audio": "artifacts/0b0519e2-a6ed-4bd0-9f38-4abcc8548331/reply.wav",
+  "agent_claimed_booked": true,
+  "http_status": 200
+}

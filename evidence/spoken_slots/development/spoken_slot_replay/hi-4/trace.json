@@ -1,0 +1,23 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "अब नेसिद अई यफ यव स्टेटम्यंत का, फ्लो यह नी प्रभा समशते हैं. यह आदि खन्टीशिन भान त्रू हैं than the condition 2 will be the answer.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 4.86,
+      "text": " अब नेसिद अई यफ यव स्टेटम्यंत का, फ्लो यह नी प्रभा समशते हैं.",
+      "avg_logprob": -0.8613558667046683
+    },
+    {
+      "start": 4.9,
+      "end": 9.6,
+      "text": " यह आदि खन्टीशिन भान त्रू हैं than the condition 2 will be the answer.",
+      "avg_logprob": -0.8613558667046683
+    }
+  ],
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 132.56992300000547,
+  "reply_audio": "artifacts/e4eac07a-c88e-41fa-820b-a39de151fe3d/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null
+}

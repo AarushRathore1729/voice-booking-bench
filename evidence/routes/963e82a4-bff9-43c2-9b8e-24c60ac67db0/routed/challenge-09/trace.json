@@ -1,0 +1,33 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "is my appointment still on Wednesday at 3 p.m.",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.56,
+      "text": " is my appointment still on Wednesday at 3 p.m.",
+      "avg_logprob": -0.2719999392827352
+    }
+  ],
+  "llm_ms": 1354.1436030000114,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 102.42369900004178,
+  "reply_audio": "artifacts/3e40d6ed-7e4f-491b-92af-5724cd8f362b/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null,
+  "config": {
+    "asr_model": "/tmp/v3/small",
+    "llm": "qwen2.5:1.5b",
+    "voice": "en_US-lessac-low.onnx",
+    "source": "synthesized",
+    "session_phone": "+919000000099",
+    "asr_implementation": "faster-whisper",
+    "llm_backend": "llama.cpp",
+    "tts_backend": "piper",
+    "input_mode": "paired_transcript",
+    "asr_language_hint": "en",
+    "batch_id": "963e82a4-bff9-43c2-9b8e-24c60ac67db0",
+    "route": "model",
+    "intent_ms": 1354.1453460000525
+  }
+}

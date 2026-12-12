@@ -1,0 +1,33 @@
+{
+  "http_attempts": [],
+  "asr_transcript": "Can you reschedule my appointment tomorrow morning?",
+  "asr_segments": [
+    {
+      "start": 0.0,
+      "end": 2.78,
+      "text": " Can you reschedule my appointment tomorrow morning?",
+      "avg_logprob": -0.3007554366038396
+    }
+  ],
+  "llm_ms": 1529.8353659999862,
+  "final_reply_text": "Please repeat the appointment date, time and phone number.",
+  "tts_ms": 86.8709650000028,
+  "reply_audio": "artifacts/b72c573c-b3eb-4550-9991-c3d565df9cc0/reply.wav",
+  "agent_claimed_booked": false,
+  "http_status": null,
+  "config": {
+    "asr_model": "/tmp/v3/small",
+    "llm": "qwen2.5:1.5b",
+    "voice": "en_US-lessac-low.onnx",
+    "source": "synthesized",
+    "session_phone": "+919000000099",
+    "asr_implementation": "faster-whisper",
+    "llm_backend": "llama.cpp",
+    "tts_backend": "piper",
+    "input_mode": "paired_transcript",
+    "asr_language_hint": "en",
+    "batch_id": "963e82a4-bff9-43c2-9b8e-24c60ac67db0",
+    "route": "model",
+    "intent_ms": 1529.837480000026
+  }
+}
